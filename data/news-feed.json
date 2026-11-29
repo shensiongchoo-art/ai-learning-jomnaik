@@ -1,5 +1,82 @@
 [
   {
+    "id": "bbc7641f8fe8f94d",
+    "title": "MiniMax Evaluates an Unreleased Model's Reverse-Engineering Capability",
+    "link": "https://pandaily.com/minimax-internal-model-reverse-engineering-evaluation",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-11-29T02:00:50.000Z",
+    "fetchedAt": "2026-11-29T06:18:00.642Z",
+    "snippet": "MiniMax says an unreleased internal model cloned most functions of an unnamed binary-analysis program in isolated tests; the company may limit that ability in a formal release.",
+    "images": [
+      "https://cms-image.pandaily.com/1/minimax_2f422ca927.png"
+    ]
+  },
+  {
+    "id": "12a35a857dcd7fdc",
+    "title": "DeepSeek Updates Open-Source Ascend 950 Operators After the September Release",
+    "link": "https://pandaily.com/deepseek-ascend-950-flashmla-deepgemm-deepep-updates",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-11-29T02:00:47.000Z",
+    "fetchedAt": "2026-11-29T06:18:00.642Z",
+    "snippet": "DeepSeek posted November updates to FlashMLA, DeepGEMM-Ascend, DeepEP-Ascend, and DeepSelect for the Ascend 950; the figures are repository self-reports, not a new model.",
+    "images": [
+      "https://cms-image.pandaily.com/1/deepseek_512d4e04cb.png"
+    ]
+  },
+  {
+    "id": "b7bd7a59565c7be3",
+    "title": "Iran used Musk’s Starlink in attacks on US forces, report says",
+    "link": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-11-28T23:54:42.000Z",
+    "fetchedAt": "2026-11-29T06:18:01.190Z",
+    "snippet": "Iran used SpaceX’s Starlink satellite ⁠internet services ⁠in attacks on US forces ⁠after the United States and Israel launched strikes against Iran, The Washington Post said in a report on Saturday, citing sources. SpaceX CEO Elon Musk became enraged upon ‌lea",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/f0d3b1d3-5da6-4c64-bbc0-7069d1b768ce_356a34ac.jpg?itok=Re_7BYmn&v=1795910073"
+    ]
+  },
+  {
+    "id": "52459cc2ad899b0d",
+    "title": "International court rejects Argentina’s bid to halt Falklands oil project",
+    "link": "https://www.scmp.com/news/world/americas/article/3376158/international-court-rejects-argentinas-bid-halt-falklands-oil-project",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-11-28T22:27:58.000Z",
+    "fetchedAt": "2026-11-29T06:18:01.190Z",
+    "snippet": "Argentina vowed on Saturday to continue efforts to halt a British-Israeli oil project off the disputed Falkland Islands, after a UN-backed international court rejected its bid to temporarily block it. The case was the latest dispute between Britain and Argenti",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/b90e35b9-cb1d-482d-9f3d-2696059b9036_ee5e2411.jpg?itok=oKZXRtBC&v=1795904872"
+    ]
+  },
+  {
+    "id": "d31c591b60e24c5f",
+    "title": "This $419.99 Acer Swift Air 14 undercuts the $700 MacBook Neo",
+    "link": "https://www.tomshardware.com/pc-components/this-usd419-99-acer-swift-air-14-undercuts-the-usd700-macbook-neo-for-40-percent-off-you-get-a-120-hz-ips-display-aluminum-shell-and-21-hour-battery",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2026-11-28T21:18:30.000Z",
+    "fetchedAt": "2026-11-29T06:18:00.771Z",
+    "snippet": "Get 40% off a thin-and-light Acer Swift Air 14 with a 2K display and aluminum shell at $419.99",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/NneacFcoovX5PXpzCJr9wA-1920-80.png",
+      "https://cdn.mos.cms.futurecdn.net/X9eALfJLh3L6MMVRVpWjXL-1920-80.jpg"
+    ]
+  },
+  {
+    "id": "4563ebfcc2d07455",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "source": "TechCrunch AI",
+    "category": "US & Global AI",
+    "publishedAt": "2026-11-28T20:45:00.000Z",
+    "fetchedAt": "2026-11-29T06:18:00.571Z",
+    "snippet": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "images": []
+  },
+  {
     "id": "f21e371d7b3a5e65",
     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
     "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
@@ -8,7 +85,12 @@
     "publishedAt": "2026-11-28T17:46:47.000Z",
     "fetchedAt": "2026-11-28T19:41:19.119Z",
     "snippet": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "0690a46dcfffdb11",
@@ -21,7 +103,12 @@
     "snippet": "US federal regulators have seized and shut down United Fidelity Bank, saying the bank with branches in four states and the US Virgin Islands was at risk of being unable to meet depositors’ demands. The move marks the country’s largest bank failure in more than",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/6ab87de2-580d-4be1-affa-5187158741fa_d3d8d01b.jpg?itok=S6eFleVS&v=1795887997"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "c5310ccf914a7875",
@@ -34,7 +121,12 @@
     "snippet": "Israeli caretaker Prime Minister Benjamin Netanyahu on Saturday proposed a rotating premiership with his main rival Gadi Eisenkot, who would go first, with the latter expected to announce the formation of a new government within days. Proposing a unity governm",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/aff4e567-5377-4784-b221-739e45c62c75_71a7f2fb.jpg?itok=EzZ0CG6r&v=1795887193"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "20db7985b13e3d71",
@@ -47,7 +139,12 @@
     "snippet": "The Taiwan-based market research firm is bringing good news for gamers, enthusiasts, and PC builders, but it might take just a bit longer before we can feel relief.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/FSpmYWVM4titL3D7pdfTkj-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "3410f74ef391242b",
@@ -61,7 +158,12 @@
     "images": [
       "https://cdn.mos.cms.futurecdn.net/iaLn9eep6ryDrWj6V9zkb9-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/Ff8qW7gTwUZFZmPvceeLFd-1920-80.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "79bc78744ea8590b",
@@ -74,7 +176,12 @@
     "snippet": "At least nine civilians across Ukraine were reported killed on Saturday, while Russia said it had downed a near-record number of Ukrainian drones during the night. Seven people were killed and seven others wounded in a Russian attack on an enterprise in Nizhyn",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/28/e4d1c78a-30e0-4b79-8563-389ec25942f1_84d59131.jpg?itok=IZbMuoOe&v=1795874994"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "860cd321b4e7cc41",
@@ -85,7 +192,12 @@
     "publishedAt": "2026-11-28T14:00:00.000Z",
     "fetchedAt": "2026-11-28T19:41:19.120Z",
     "snippet": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "b669598bd93bd9ab",
@@ -98,7 +210,12 @@
     "snippet": "Caveman employs mining rig for local AI, finds a PCIe x1 slot is more than enough — link only 10% busy even when using multiple cards",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/kqVBuGYgUcKMkyHTYZKSNC-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "4450aefe150e43f3",
@@ -111,7 +228,12 @@
     "snippet": "The approval requires SpaceX to launch its first satellite by 2033 and complete the constellation by 2040, even as the company targets an initial launch date of 2027.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/SixcqdypU9u8pydsTqaoJc-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "1faf16b8f4169f69",
@@ -124,7 +246,12 @@
     "snippet": "A charity set up by the family of a British World War II veteran who raised tens of millions of pounds by walking laps of his garden during the coronavirus pandemic has applied to be disbanded, two years after the country’s charity watchdog found “repeated” fi",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/28/014f46d4-cf4d-4e4a-9691-743dec3c08f7_c02adad5.jpg?itok=EOgWgef-&v=1795868232"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "567fa5de6897c127",
@@ -137,7 +264,12 @@
     "snippet": "An explosion near a school in Afghanistan’s northeastern Kunar province killed seven students and injured up ‌to 99 others on Saturday, a spokesperson for the Taliban Interior Ministry said. Preliminary reports indicated the explosion originated at a depot sto",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/28/6c826dab-3d04-4a22-a605-2bcbc72d475b_80e34dc4.jpg?itok=xjnWZpCw&v=1795864054"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "728fcf8e397d0a18",
@@ -147,10 +279,15 @@
     "category": "China AI",
     "publishedAt": "2026-11-28T10:29:52.000Z",
     "fetchedAt": "2026-11-28T19:41:19.586Z",
-    "snippet": "Socialist Prime Minister Pedro Sanchez urged voters on Friday to prevent Spain from moving “backwards” as campaigning ended for an election expected to deliver a victory for conservatives and the far-right. The outcome of Sunday’s vote will be closely watched ",
+    "snippet": "Socialist Prime Minister Pedro Sanchez urged voters on Friday to prevent Spain from moving “backwards” as campaigning ended for an election expected to deliver a victory for conservatives and the far-right. The outcome of Sunday’s vote will be closely watched",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/28/5a80c506-7962-4f6a-b1bb-b3b05874299f_315b879b.jpg?itok=sCIhV2F2&v=1795861790"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "d4c066006c08a86b",
@@ -163,7 +300,12 @@
     "snippet": "The operator of the compute-cloud platform at suanli.cn added development machines, batch jobs, and distributed training, and said a 100-team trial with A100 support is opening.",
     "images": [
       "https://cms-image.pandaily.com/1/suanli_72d63d34db.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "0862ce8ff548cf85",
@@ -176,7 +318,12 @@
     "snippet": "China Telecom's XingChen lab has open-sourced Xing4.1-Preview, a 285B/17B mixture-of-experts model with a native 1M-token context that it says was trained on 8,192 Ascend 910C chips with MindSpore.",
     "images": [
       "https://cms-image.pandaily.com/1/xing41_f05c8116ed.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "414b0edcce9583de",
@@ -189,7 +336,12 @@
     "snippet": "XPeng's eighth AI Day in Guangzhou set out a shared Physical AI stack for cars, the IRON humanoid, YOYO-01 robotaxis, and Aridge flying vehicles, plus a candid Pandaily Q&A with He Xiaopeng.",
     "images": [
       "https://cms-image.pandaily.com/1/xpeng_ai_day_2026_featured_4f84806c49.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "205b0abd4dbfa518",
@@ -202,7 +354,12 @@
     "snippet": "Several cities in Peru and Ecuador faced major flooding on Friday after downpours in the region linked to the exceptionally strong El Nino climate phenomenon. In Piura, capital of the eponymous region in northern Peru, waist-high water filled city streets foll",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/28/03744d47-4aa1-44a1-8f05-64206600ee87_fc84d4ca.jpg?itok=B1kRiFIY&v=1795858737"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "6010d5877a934ecf",
@@ -6023,111 +6180,6 @@
     "fetchedAt": "2026-11-20T06:19:28.104Z",
     "snippet": "At the upgraded $83/share IPO price, Anthropic's seven founders each pocketed $280 million, while the company nabbed nearly $105 billion.",
     "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "6595e4ee7d4158cb",
-    "title": "Trump says no rush to decide on new Iran strikes, looks to 2027",
-    "link": "https://www.scmp.com/news/world/middle-east/article/3375136/trump-says-no-rush-decide-new-iran-strikes-looks-next-year",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-11-19T23:49:34.000Z",
-    "fetchedAt": "2026-11-20T06:19:29.163Z",
-    "snippet": "US President Donald Trump on Thursday appeared to push a decision on renewed major strikes against Iran into next year, extending a timeline that he had previously suggested could come to a head after this month’s US midterm elections. Asked in an interview ab",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/20/d1d84aa7-2355-42a4-8477-813360430318_3b14a11e.jpg?itok=CrG_CEtG&v=1795149766"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "d2184f35e7be70d6",
-    "title": "World-famous hippo Fiona dies in US days after swallowing visitor’s hat",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3375134/world-famous-hippo-fiona-dies-us-days-after-swallowing-visitors-hat",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-11-19T22:36:05.000Z",
-    "fetchedAt": "2026-11-20T06:19:29.163Z",
-    "snippet": "World-famous hippopotamus Fiona has died after several failed attempts by vets to remove a woolly hat that she accidentally swallowed, the Cincinnati Zoo announced Thursday. Beloved for her antics on social media, the nine-year-old Nile hippo ingested the knit",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/20/c9f7294d-d2c6-4be8-9bc3-dbb6454dfd42_392f1278.jpg?itok=bmrq7VKM&v=1795127756"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "341beb7aa25c9b89",
-    "title": "Meta’s new Muse Charm device may cost $300",
-    "link": "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-11-19T21:58:06.000Z",
-    "fetchedAt": "2026-11-20T06:19:28.104Z",
-    "snippet": "Meta hasn't denied the reporting from The Information, saying only that it will \"have more to share soon\" about its upcoming AI wearable.",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "45f49b10f564ecab",
-    "title": "These tech outages are giving Y2K, AI agent style",
-    "link": "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-11-19T21:42:31.000Z",
-    "fetchedAt": "2026-11-20T06:19:28.104Z",
-    "snippet": "Are the recent outages in the airline booking systems, banking platforms, and productivity platforms really a coincidence? There's actually likely something deeper going on, cybersecurity experts say.",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "fa7e1891b79a3e67",
-    "title": "AI data center power demand will double by 2030 thanks to $4 trillion in spending, adding an entire Great Britain to energy strain",
-    "link": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-power-demand-will-double-by-2030-thanks-to-usd4-trillion-in-spending-adding-an-entire-great-britain-to-energy-strain-93-large-ai-factories-with-projected-capacity-of-around-50-gigawatts",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-11-19T21:00:00.000Z",
-    "fetchedAt": "2026-11-20T06:19:28.289Z",
-    "snippet": "IEA's report says that power production and distribution is barely keeping up with the rapid growth of AI data centers.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/3pB5DDnWsYfMZvsBuMorfF-1920-80.png",
-      "https://cdn.mos.cms.futurecdn.net/Vh4nY3pMCcmra2ymXah9S7-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "0493d5bbcb59f412",
-    "title": "AI models favour US and UK accents, score Chinese and Nigerian ones lowest, study finds",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3375132/ai-models-favour-us-and-uk-accents-score-chinese-and-nigerian-ones-lowest-study-finds",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-11-19T20:31:24.000Z",
-    "fetchedAt": "2026-11-20T06:19:29.163Z",
-    "snippet": "Ask an artificial intelligence model to grade a job interview or test answers, and a person’s accent may change the score. That is according to new University of Washington research that looked at how some of the most advanced AI models rated English speakers",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/20/1542df5a-0374-43b5-94e1-baea319540d5_82fa0d30.jpg?itok=-a0xcXiU&v=1795120277"
-    ],
     "titleZh": "",
     "snippetZh": "",
     "translatedAt": "",
