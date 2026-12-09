@@ -1,5 +1,191 @@
 [
   {
+    "id": "31b01dcf27a7c7c2",
+    "title": "Developer tracks nearly 250 delivery drone passes in one day with do-it-yourself rooftop tracker, shares map of flights online — developer shares free live heatmap and flight-path replay",
+    "link": "https://www.tomshardware.com/maker-stem/developer-tracks-nearly-250-delivery-drone-passes-in-one-day-with-do-it-yourself-rooftop-tracker-shares-map-of-flights-online-developer-shares-free-live-heatmap-and-flight-path-replay",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2026-12-09T10:00:00.000Z",
+    "fetchedAt": "2026-12-09T10:18:16.692Z",
+    "snippet": "Daring developer designs dedicated delivery drone monitoring device for divining aircrafts' density — tracker marked nearly 250 buzzes in a single day",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/3YdUrxgScCGw6Y78xQGjbc-1920-80.png"
+    ]
+  },
+  {
+    "id": "88355fc3c0aca5e8",
+    "title": "AI lab develops generative AI for creating Minecraft worlds at block resolution",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2026-12-09T10:00:00.000Z",
+    "fetchedAt": "2026-12-09T10:18:16.692Z",
+    "snippet": "Dream-Cubed is a serious attempt to bring generative AI technology to the world of interactive 3D environments.",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
+    ]
+  },
+  {
+    "id": "64287f99f0072d1f",
+    "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+    "link": "https://arxiv.org/abs/2612.11759",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "fetchedAt": "2026-12-09T10:18:16.705Z",
+    "snippet": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language me",
+    "images": []
+  },
+  {
+    "id": "7495f4bd877e34de",
+    "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+    "link": "https://arxiv.org/abs/2612.11765",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "fetchedAt": "2026-12-09T10:18:16.705Z",
+    "snippet": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three",
+    "images": []
+  },
+  {
+    "id": "9a62d352ea987283",
+    "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+    "link": "https://arxiv.org/abs/2612.11766",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "fetchedAt": "2026-12-09T10:18:16.705Z",
+    "snippet": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, e",
+    "images": []
+  },
+  {
+    "id": "4e0c76c69b7b6228",
+    "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+    "link": "https://arxiv.org/abs/2612.11771",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "fetchedAt": "2026-12-09T10:18:16.706Z",
+    "snippet": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decom",
+    "images": []
+  },
+  {
+    "id": "9919a985d9948358",
+    "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+    "link": "https://arxiv.org/abs/2612.11820",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "fetchedAt": "2026-12-09T10:18:16.706Z",
+    "snippet": "arXiv:2612.11820v1 Announce Type: new Abstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensiti",
+    "images": []
+  },
+  {
+    "id": "2da18f9dc41d573f",
+    "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+    "link": "https://arxiv.org/abs/2612.11826",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "fetchedAt": "2026-12-09T10:18:16.706Z",
+    "snippet": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or t",
+    "images": []
+  },
+  {
+    "id": "71d5dcf872925e1e",
+    "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+    "link": "https://arxiv.org/abs/2612.11856",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "fetchedAt": "2026-12-09T10:18:16.706Z",
+    "snippet": "arXiv:2612.11856v1 Announce Type: new Abstract: Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural boundary, multi-generation",
+    "images": []
+  },
+  {
+    "id": "48ad8baf4cedbf5c",
+    "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+    "link": "https://arxiv.org/abs/2612.11870",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "fetchedAt": "2026-12-09T10:18:16.706Z",
+    "snippet": "arXiv:2612.11870v1 Announce Type: new Abstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aerial vehicles (UAVs) on long-horizon, partially observed missions remains unclear. We",
+    "images": []
+  },
+  {
+    "id": "10d6e1a6619f06bb",
+    "title": "Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks",
+    "link": "https://arxiv.org/abs/2612.11929",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "fetchedAt": "2026-12-09T10:18:16.706Z",
+    "snippet": "arXiv:2612.11929v1 Announce Type: new Abstract: Modern Water Distribution Networks(WDNs) are critical infrastructures with dynamic conditions, and state estimation of these complex distributed network systems is inherently challenging, especially with dynamic ",
+    "images": []
+  },
+  {
+    "id": "3284a807ef5d0201",
+    "title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay",
+    "link": "https://arxiv.org/abs/2612.11933",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "fetchedAt": "2026-12-09T10:18:16.706Z",
+    "snippet": "arXiv:2612.11933v1 Announce Type: new Abstract: Weight-space programming instills a capability in a trained network by executing a \\emph{weight program} that reads the current weights and returns an update to the weights. Once several programs are installed, r",
+    "images": []
+  },
+  {
+    "id": "1e140048f81ae5e3",
+    "title": "UK police uncover hundreds of online networks dedicated to drugging, raping women",
+    "link": "https://www.scmp.com/news/world/europe/article/3377376/uk-police-uncover-hundreds-online-networks-dedicated-drugging-raping-women",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-12-09T03:46:14.000Z",
+    "fetchedAt": "2026-12-09T10:18:17.008Z",
+    "snippet": "British police said on Tuesday they had identified hundreds of online networks dedicated to drugging and sexually assaulting women, with thousands of men sharing images of the abuse and advice on how to do it. The crime, which authorities describe as organised",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/e979bfc5-463a-4d5a-87a7-0ef732c165e2_7590b85b.jpg?itok=yeYQLQ51&v=1796787965"
+    ]
+  },
+  {
+    "id": "4c55b108e18c57b7",
+    "title": "NeuroXess Starts GCP Registrational Trial of Triple-F Speech Brain-Computer Interface",
+    "link": "https://pandaily.com/neuroxess-triple-f-speech-bci-gcp-registrational-trial",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-12-09T02:30:48.000Z",
+    "fetchedAt": "2026-12-09T10:18:16.606Z",
+    "snippet": "NeuroXess says its fully implanted, fully wireless Triple-F speech BCI has started a GCP registrational trial at Huashan Hospital for patients with severe speech impairment.",
+    "images": [
+      "https://cms-image.pandaily.com/1/neuroxess_speech_bci_d241759e41.png"
+    ]
+  },
+  {
+    "id": "5699af6b4176e46b",
+    "title": "MiniMax Releases MiniMax Code Technical Report Comparing Eight Agent Harnesses on 230 Tasks",
+    "link": "https://pandaily.com/minimax-code-technical-report-harness-efficiency",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-12-09T02:30:42.000Z",
+    "fetchedAt": "2026-12-09T10:18:16.607Z",
+    "snippet": "MiniMax released a technical report on MiniMax Code: with the same M4 model on 230 tasks, it scored 57.59% vs Claude Code's 58.18%, using 57.1% fewer tokens.",
+    "images": [
+      "https://cms-image.pandaily.com/1/minimax_code_report_905cb3eab7.png"
+    ]
+  },
+  {
+    "id": "02c705280eb0638b",
+    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+    "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "source": "TechCrunch AI",
+    "category": "US & Global AI",
+    "publishedAt": "2026-12-08T23:54:44.000Z",
+    "fetchedAt": "2026-12-09T10:18:16.532Z",
+    "snippet": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+    "images": []
+  },
+  {
     "id": "727819c2ec95a462",
     "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
     "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
@@ -7,6 +193,22 @@
     "category": "US & Global AI",
     "publishedAt": "2026-12-08T23:06:51.000Z",
     "fetchedAt": "2026-12-08T23:16:07.122Z",
+    "snippet": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
+  },
+  {
+    "id": "8c204ccc6d391d03",
+    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "source": "TechCrunch AI",
+    "category": "US & Global AI",
+    "publishedAt": "2026-12-08T23:06:51.000Z",
+    "fetchedAt": "2026-12-09T10:18:16.534Z",
     "snippet": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
     "images": []
   },
@@ -21,7 +223,12 @@
     "snippet": "US envoy Jared Kushner said on Tuesday that military representatives from the United States, Ukraine, key European countries and Nato would meet in Brussels “over the coming days” for talks on the Ukraine war. The aim is “to plan post-war security arrangements",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/7447ad53-b879-4c46-b195-e4d4eed29ad8_d1c6e9c3.jpg?itok=NPF-aw6j&v=1796767665"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "406d2e14c276ee43",
@@ -35,7 +242,12 @@
     "images": [
       "https://cdn.mos.cms.futurecdn.net/YAxQQsbvwDfFaHJ7zGMocj-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/Ff8qW7gTwUZFZmPvceeLFd-1920-80.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "aff373628be2676d",
@@ -49,7 +261,12 @@
     "images": [
       "https://cdn.mos.cms.futurecdn.net/Uv5wjssM7zH4Bq9VGAsRV3-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/p2QqhVFP7dTRWfeVBCYBYV-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "db966f70fcfdc087",
@@ -62,7 +279,12 @@
     "snippet": "British lawmakers voted on Tuesday for an ⁠initial £3 billion (US$3.9 billion) refurbishment plan for ⁠the Houses of Parliament, aiming to ⁠save one of the most famous buildings in Britain and a symbol of democracy across the world from falling apart. The Pala",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/e18bd562-68ca-4bba-88b1-2364c5ddc698_a2b779b0.jpg?itok=kyUI_NEZ&v=1796762291"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "3d6b6dc3bd7ab6ca",
@@ -73,7 +295,12 @@
     "publishedAt": "2026-12-08T20:32:13.000Z",
     "fetchedAt": "2026-12-08T23:16:07.122Z",
     "snippet": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "e6b63874a06ceb6e",
@@ -84,7 +311,12 @@
     "publishedAt": "2026-12-08T20:08:46.000Z",
     "fetchedAt": "2026-12-08T23:16:07.123Z",
     "snippet": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "eb70c0ccad1a957b",
@@ -98,7 +330,12 @@
     "images": [
       "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg",
       "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-500x500.jpeg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "7edce7db9fce2540",
@@ -109,7 +346,12 @@
     "publishedAt": "2026-12-08T19:45:07.000Z",
     "fetchedAt": "2026-12-08T23:16:07.123Z",
     "snippet": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "91a87a40c9c1a8d9",
@@ -123,7 +365,12 @@
     "images": [
       "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
       "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-500x500.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "a0d2524247607476",
@@ -137,7 +384,12 @@
     "images": [
       "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
       "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-500x500-1796755336.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "e50163be57884786",
@@ -148,7 +400,12 @@
     "publishedAt": "2026-12-08T18:04:02.000Z",
     "fetchedAt": "2026-12-08T23:16:07.123Z",
     "snippet": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "01da98883a07e0d7",
@@ -159,7 +416,12 @@
     "publishedAt": "2026-12-08T18:00:00.000Z",
     "fetchedAt": "2026-12-08T23:16:07.123Z",
     "snippet": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "74dd2a3827dac8ed",
@@ -173,7 +435,12 @@
     "images": [
       "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
       "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-500x500.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "63aaae713ea05069",
@@ -187,7 +454,12 @@
     "images": [
       "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
       "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-500x500-1796747844.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "fc9bbfcf034a2811",
@@ -198,7 +470,12 @@
     "publishedAt": "2026-12-08T17:00:38.000Z",
     "fetchedAt": "2026-12-08T23:16:07.123Z",
     "snippet": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "a6f35b64e8dbe1a2",
@@ -211,7 +488,12 @@
     "snippet": "Open source software legend ESR reckons that the very public takedown of Jensen Huang 'wasn't about national security or chips smuggling at all.'",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/mVqGg4z9rqtVT8b8wFP3EE-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "39e424fcd39e54d9",
@@ -222,7 +504,12 @@
     "publishedAt": "2026-12-08T17:00:00.000Z",
     "fetchedAt": "2026-12-08T23:16:07.123Z",
     "snippet": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "73b46e3faf3629ed",
@@ -233,7 +520,12 @@
     "publishedAt": "2026-12-08T17:00:00.000Z",
     "fetchedAt": "2026-12-08T23:16:07.137Z",
     "snippet": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "672c6c8ef0506df6",
@@ -246,7 +538,12 @@
     "snippet": "Intel's upcoming Core Ultra 9 4950K from the Nova Lake family has popped up on Geekbench, showing an NPU that's multiple times faster than Arrow Lake.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/sQkjcrWci3QikXR5qNxa4d-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "1b8a2b187ddb1e84",
@@ -257,7 +554,12 @@
     "publishedAt": "2026-12-08T16:00:00.000Z",
     "fetchedAt": "2026-12-08T23:16:07.123Z",
     "snippet": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "b3ac66e2d5433542",
@@ -268,7 +570,12 @@
     "publishedAt": "2026-12-08T16:00:00.000Z",
     "fetchedAt": "2026-12-08T23:16:07.123Z",
     "snippet": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "019a91e603077dbb",
@@ -283,7 +590,12 @@
       "https://cdn.mos.cms.futurecdn.net/GaApRBvKnVQyVEjHYGvZDo-1920-80.png",
       "https://cdn.mos.cms.futurecdn.net/xQJEvodAnT2oMQYNNVh75B-1920-80.png",
       "https://cdn.mos.cms.futurecdn.net/oHCc7At8j4pqWXJnqgyghP-1920-80.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "fbb2062b6a86ed14",
@@ -296,7 +608,12 @@
     "snippet": "New York Congresswoman Alexandria Ocasio-Cortez will forgo a presidential campaign to run for the US Senate in 2028, announcing in an email to supporters on Tuesday that she would seek to succeed retiring Senate Democratic leader Chuck Schumer. “Today I am dec",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/f6810116-c4f7-47c4-807d-955dbd87c44f_f4c6d582.jpg?itok=2MDLEyAX&v=1796740977"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "46b50fda695edf82",
@@ -310,7 +627,12 @@
     "images": [
       "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
       "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-500x500.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "3fdd9d270ba9bc2f",
@@ -323,7 +645,12 @@
     "snippet": "The Dodge Momentum Index shows a nearly 26% increase year-on-year on non-residential building construction, with the growth mostly attributed to data center projects.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/cqnY8rTnqnhLpHddCA5qrn-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "cb2500cf9eaaa39e",
@@ -336,7 +663,12 @@
     "snippet": "The move to require data centers in Singapore, Thailand, Malaysia, and Indonesia to acquire export licenses before they could receive Nvidia chips has thrown a wrench in this smuggling pipeline.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/rVdu8MPJKTiwZBPkhREhVe-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "9427fa6b5eb5e445",
@@ -349,7 +681,12 @@
     "snippet": "Car makers are spending millions of dollars and scrambling to source vital components being consumed by AI data centers.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/rjYxf93bAF59bH2mftvzCc-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "536328c968d6f59b",
@@ -363,7 +700,12 @@
     "images": [
       "https://cdn.mos.cms.futurecdn.net/5rGBW3UFDDrVuTBM6iojea-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/MaJ338dWkkSGr3iQtuyY2a-1920-80.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "fd5f489b4f1aabac",
@@ -373,10 +715,15 @@
     "category": "US & Global AI",
     "publishedAt": "2026-12-08T13:10:00.000Z",
     "fetchedAt": "2026-12-08T23:16:07.137Z",
-    "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would ",
+    "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would",
     "images": [
       "https://wp.technologyreview.com/wp-content/uploads/2024/04/Users_Glass-thumb.jpg?w=840"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "9a7ec7eb95e9a437",
@@ -390,7 +737,12 @@
     "images": [
       "https://cdn.mos.cms.futurecdn.net/hQqM7S2WLBiNCwo3mZiKE3-1920-80.png",
       "https://cdn.mos.cms.futurecdn.net/Vh4nY3pMCcmra2ymXah9S7-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "722cf664f575c4a5",
@@ -405,7 +757,12 @@
       "https://wp.technologyreview.com/wp-content/uploads/2026/12/tamagochi.png?w=840",
       "https://wp.technologyreview.com/wp-content/uploads/2026/12/nostalgia2-5-final.webp?w=800",
       "https://wp.technologyreview.com/wp-content/uploads/2026/12/flip-phone.png?w=840"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "8ec282b1aaa51786",
@@ -418,7 +775,12 @@
     "snippet": "Ant Digital open-sourced LingDT-Decision-Fast-1.0 on Ling-3.0-tiny (7.9B/1.3B MoE): up to 2.83× throughput vs prior 4B, internal 85.56% on 15 benches. Successor to Oct LingDT-Decision-1.0.",
     "images": [
       "https://cms-image.pandaily.com/1/lingdt_fast_bb34494668.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "4021281d3430645c",
@@ -431,7 +793,12 @@
     "snippet": "OmAI Lab released VLX-Decide for edge multimodal decisions via direct scoring; Qbitai cites 97ms latency and MADI 85.9 for the 27B. HF is preview under OmAI Model License v1.0—not Apache/MIT.",
     "images": [
       "https://cms-image.pandaily.com/1/vlx_decide_0ad3346e72.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "897aad54fb25abc0",
@@ -442,7 +809,12 @@
     "publishedAt": "2026-12-08T05:00:00.000Z",
     "fetchedAt": "2026-12-08T23:16:07.500Z",
     "snippet": "arXiv:2612.08011v1 Announce Type: new Abstract: An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path. Outcome-only evaluation hides these cases, while runtime-specific logs make process checks diffic",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "c3570f792b3c517c",
@@ -453,7 +825,12 @@
     "publishedAt": "2026-12-08T05:00:00.000Z",
     "fetchedAt": "2026-12-08T23:16:07.500Z",
     "snippet": "arXiv:2612.08012v1 Announce Type: new Abstract: State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me), evaluative (CARE: another party's welfare is at stake), or param",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "765af5144c6a5d8c",
@@ -464,7 +841,12 @@
     "publishedAt": "2026-12-08T05:00:00.000Z",
     "fetchedAt": "2026-12-08T23:16:07.500Z",
     "snippet": "arXiv:2612.08013v1 Announce Type: new Abstract: Recruitment professionals increasingly rely on cloud-based LLMs to screen candidate resumes, but transmitting resumes containing Personally Identifiable Information to third-party servers introduces significant d",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "1e7e45a4d20c76f5",
@@ -475,7 +857,12 @@
     "publishedAt": "2026-12-08T05:00:00.000Z",
     "fetchedAt": "2026-12-08T23:16:07.501Z",
     "snippet": "arXiv:2612.08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches. We use this framework to define an extension of ASP where user",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "32042d041a95cedf",
@@ -486,7 +873,12 @@
     "publishedAt": "2026-12-08T05:00:00.000Z",
     "fetchedAt": "2026-12-08T23:16:07.501Z",
     "snippet": "arXiv:2612.08225v1 Announce Type: new Abstract: In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines. Luke Sernau and colleagues at Anthropic have since released a",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "24b8d436237a7e14",
@@ -497,7 +889,12 @@
     "publishedAt": "2026-12-08T05:00:00.000Z",
     "fetchedAt": "2026-12-08T23:16:07.501Z",
     "snippet": "arXiv:2612.08227v1 Announce Type: new Abstract: As large language model (LLM) powered agents increasingly rely on external tools, should the tools for a dedicated service be exposed directly to the client agent's LLM (Direct Tool Exposure, DTE), or should they",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "06bbdff23db12a7a",
@@ -508,7 +905,12 @@
     "publishedAt": "2026-12-08T05:00:00.000Z",
     "fetchedAt": "2026-12-08T23:16:07.501Z",
     "snippet": "arXiv:2612.08240v1 Announce Type: new Abstract: Simulated users are increasingly used to evaluate and train interactive systems. Their trustworthiness is usually reported as a single ``human-likeness'' or fidelity score. We argue that this number aggregates se",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "b3abd9ddf41389eb",
@@ -519,7 +921,12 @@
     "publishedAt": "2026-12-08T05:00:00.000Z",
     "fetchedAt": "2026-12-08T23:16:07.501Z",
     "snippet": "arXiv:2612.08245v1 Announce Type: new Abstract: Generative AI can translate verbal descriptions of optimization problems into mathematical formulations, write solver code, and explain resulting solutions with increasing proficiency. This raises the possibility",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "c79e2472894e5dbd",
@@ -530,7 +937,12 @@
     "publishedAt": "2026-12-08T05:00:00.000Z",
     "fetchedAt": "2026-12-08T23:16:07.501Z",
     "snippet": "arXiv:2612.08251v1 Announce Type: new Abstract: Reinforcement learning with outcome rewards, as in GRPO, assigns the same scalar reward to every token in a trajectory, which gives a sparse and increasingly weak learning signal on long, multi-turn agentic tasks",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "93cb9333d5dafe2f",
@@ -541,7 +953,12 @@
     "publishedAt": "2026-12-08T05:00:00.000Z",
     "fetchedAt": "2026-12-08T23:16:07.501Z",
     "snippet": "arXiv:2612.08258v1 Announce Type: new Abstract: When a language model roleplays a character, it may represent the character's beliefs separately from a role-independent representation of truth. This complicates the interpretation of truth probes. We study trut",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "faac939e9b6054dd",
@@ -554,7 +971,12 @@
     "snippet": "Alibaba formally launched HappyWan on Dec 8: up to 45s native video, 70 multimodal refs, API from 0.3 yuan/s, live on Qwen surfaces—after fal listed it without an Alibaba announcement.",
     "images": [
       "https://cms-image.pandaily.com/1/happywan_95732cba16.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "7d8101cbd69f2ccb",
@@ -567,7 +989,12 @@
     "snippet": "Huawei Computing said eight Atlas 150 (Ascend 950PR) cards generated MiniMax-H3 T2VA in 4.379s for 5s and 13.859s for 15s clips—under playback—on vLLM-Omni and MindIE-SD.",
     "images": [
       "https://cms-image.pandaily.com/1/atlas150_ec9fd68b0e.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "8b479c65bc19f799",
@@ -580,7 +1007,12 @@
     "snippet": "MiniMax open-sourced MFlashKV to park long-context KV cache on remote NVMe SSDs, citing ~99.4% media-cost cuts vs HBM and Ascend 950DT support—M4 infrastructure, not a new model.",
     "images": [
       "https://cms-image.pandaily.com/1/mflashkv_7d53e02464.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "d6728eac467a02ff",
@@ -611,7 +1043,12 @@
     "snippet": "Tom Cruise ⁠plans to attend January’s ⁠Golden Globe Awards after ⁠receiving a surprise best actor nomination for the box-office flop Digger, marking a return to a ceremony he protested against five years ago by handing back his three trophies. “Looking forward",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/b8f4f460-4f70-4cf3-a4b4-993f89ee05b1_9afdb22d.jpg?itok=t5fYtLdo&v=1796701219"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "112d8fa411305e63",
@@ -5579,297 +6016,6 @@
     "publishedAt": "2026-11-30T15:45:19.000Z",
     "fetchedAt": "2026-12-01T01:24:39.049Z",
     "snippet": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "5efabbfce112fe73",
-    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-    "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-11-30T15:05:53.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.049Z",
-    "snippet": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "9861a4cedb9e1266",
-    "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-    "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-    "source": "Ars Technica AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-11-30T14:40:03.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.262Z",
-    "snippet": "The former AI partners are trading accusations as they prepare to compete in hardware.",
-    "images": [
-      "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-1024x648.jpg",
-      "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-500x500.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "c4c0cf538a91203b",
-    "title": "This startup uses AI to predict building and bridge collapses from space",
-    "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-11-30T14:23:06.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.049Z",
-    "snippet": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "577e450e09a16790",
-    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-    "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-11-30T14:11:43.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.049Z",
-    "snippet": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "db61b4af8a6e4d60",
-    "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-    "link": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
-    "source": "MIT Technology Review",
-    "category": "US & Global AI",
-    "publishedAt": "2026-11-30T13:10:00.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.090Z",
-    "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Fu",
-    "images": [
-      "https://wp.technologyreview.com/wp-content/uploads/2026/06/TR_Geoengineering_r2_layers.jpg?w=840"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "f5b287976efe484c",
-    "title": "Greater Zurich: A frontier lab for physical AI",
-    "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-    "source": "MIT Technology Review",
-    "category": "US & Global AI",
-    "publishedAt": "2026-11-30T13:00:00.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.090Z",
-    "snippet": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drink",
-    "images": [
-      "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "73343d99166c873d",
-    "title": "Inside Seres' Super Factories: A Chongqing Tour of Assembly and Range-Extenders",
-    "link": "https://pandaily.com/inside-seres-super-factories-longxing-range-extenders",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-11-30T12:11:27.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.161Z",
-    "snippet": "A technical tour of Seres' Longxing Super Factory and University Town powertrain plant set out the robotics and range-extender systems behind AITO production, with company figures attributed.",
-    "images": [
-      "https://cms-image.pandaily.com/1/seres_longxing_header_ce8b19580e.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "9dc7d61a0b74faff",
-    "title": "AI learns from us. How can we learn from AI?",
-    "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-    "source": "MIT Technology Review",
-    "category": "US & Global AI",
-    "publishedAt": "2026-11-30T10:00:00.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.090Z",
-    "snippet": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "ba0a094cf6b7264c",
-    "title": "Two GalaxySpace X-Band SAR Satellites Reach Orbit on Chang Zheng-6C Y3",
-    "link": "https://pandaily.com/galaxyspace-zhongke-satellite-x-band-sar-chang-zheng-6c-y3",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-11-30T07:00:15.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.161Z",
-    "snippet": "Two GalaxySpace X-band SAR satellites for Zhongke Satellite reached planned orbit on November 29 aboard a Chang Zheng-6C Y3 rocket from Taiyuan.",
-    "images": [
-      "https://cms-image.pandaily.com/1/galaxy_ed2e4f546e.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "b7b0d39cf45c919e",
-    "title": "Ministry of Education Issues an AI Literacy Framework (2026 Edition) for School Students",
-    "link": "https://pandaily.com/ministry-of-education-ai-literacy-framework-2026-edition",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-11-30T07:00:06.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.161Z",
-    "snippet": "China's Ministry of Education issued an AI literacy framework (2026 edition) in a November 30 bulletin; the accompanying notice is dated November 26.",
-    "images": [
-      "https://cms-image.pandaily.com/1/moe_ddaff156c2.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "561fd6e7de867bf3",
-    "title": "KNOWIN Shows Foldable KNOWIN-X1 Home Robot at Hi-Tech Fair, Plans 2027 Production",
-    "link": "https://pandaily.com/knowin-x1-foldable-home-robot-hi-tech-fair-mass-production-plan",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-11-30T06:59:57.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.162Z",
-    "snippet": "KNOWIN demonstrated the foldable KNOWIN-X1 at the China Hi-Tech Fair and said it plans 2027 mass production for homes; the robot is not already in homes at scale.",
-    "images": [
-      "https://cms-image.pandaily.com/1/knowin_b555003524.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "0624a4c8c739ce1e",
-    "title": "Manifold AI Releases WorldScape Policy 2.5-Preview, a World-Action Model",
-    "link": "https://pandaily.com/manifold-ai-worldscape-policy-2-5-preview-world-action-model",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-11-30T06:59:49.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.162Z",
-    "snippet": "Manifold AI released WorldScape Policy 2.5-Preview, with a reported RoboDojo-Sim macro success rate of 36.05 among entries that did not use an external Agent.",
-    "images": [
-      "https://cms-image.pandaily.com/1/worldscape_f12e2e1776.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "8d19533a3abc6ac2",
-    "title": "Tencent Officially Launches Chatterfly Voice Assistant on Windows, macOS, Android and iOS",
-    "link": "https://pandaily.com/tencent-chatterfly-voice-assistant-windows-macos-android-ios",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-11-30T06:59:40.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.162Z",
-    "snippet": "Tencent formally released Chatterfly on November 30, with Windows, macOS, Android, and iOS clients available; a HarmonyOS version is listed as coming soon.",
-    "images": [
-      "https://cms-image.pandaily.com/1/chatterfly_61e01ee3cd.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "e0b773463b9d9ca8",
-    "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-    "link": "https://arxiv.org/abs/2611.35062",
-    "source": "arXiv AI",
-    "category": "Other AI Tech",
-    "publishedAt": "2026-11-30T05:00:00.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.477Z",
-    "snippet": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "36d1dd7a81d50126",
-    "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-    "link": "https://arxiv.org/abs/2611.35069",
-    "source": "arXiv AI",
-    "category": "Other AI Tech",
-    "publishedAt": "2026-11-30T05:00:00.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.477Z",
-    "snippet": "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate de",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "e828c4fbb6d5bd8a",
-    "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-    "link": "https://arxiv.org/abs/2611.35150",
-    "source": "arXiv AI",
-    "category": "Other AI Tech",
-    "publishedAt": "2026-11-30T05:00:00.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.477Z",
-    "snippet": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately de",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "066f307c2a11f7bb",
-    "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-    "link": "https://arxiv.org/abs/2611.35156",
-    "source": "arXiv AI",
-    "category": "Other AI Tech",
-    "publishedAt": "2026-11-30T05:00:00.000Z",
-    "fetchedAt": "2026-12-01T01:24:39.478Z",
-    "snippet": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper",
     "images": [],
     "titleZh": "",
     "snippetZh": "",
