@@ -1,5 +1,610 @@
 [
   {
+    "id": "7e6b7c3191a073e3",
+    "title": "Tails of 2 planes collide on tarmac at New York’s JFK Airport",
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3378161/tails-2-planes-collide-tarmac-new-yorks-jfk-airport",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-12-15T09:06:17.000Z",
+    "fetchedAt": "2026-12-15T09:42:57.245Z",
+    "snippet": "The tails of two planes collided on the ground at New York’s John F. Kennedy International ‌Airport overnight, causing minor injuries to three people but not disrupting airport operations, officials said on Tuesday. The planes involved in the incident were El ",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/cf470636-3fc3-4c17-a6cf-ae8ada60d23c_c9eaa0bd.jpg?itok=IB-XcYR5&v=1797325573"
+    ]
+  },
+  {
+    "id": "73cb2e8e869a6569",
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "source": "MIT Technology Review",
+    "category": "US & Global AI",
+    "publishedAt": "2026-12-15T08:24:23.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.768Z",
+    "snippet": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be prac",
+    "images": []
+  },
+  {
+    "id": "f7591ed4f30fc1c3",
+    "title": "Citation dropped against US woman, 70, shocked with taser as town’s police quit",
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3378143/citation-dropped-against-us-woman-70-shocked-taser-towns-police-quit",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-12-15T07:50:01.000Z",
+    "fetchedAt": "2026-12-15T09:42:57.245Z",
+    "snippet": "Authorities dropped a traffic citation Monday against a 70-year-old Oklahoma woman who was shocked with a taser three times during a traffic stop earlier this month – an incident that went viral and led the police chief and all three officers of a small town t",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/25c3066e-4d41-4caf-93a9-286066f44626_0195e173.jpg?itok=80YLMa92&v=1797320999"
+    ]
+  },
+  {
+    "id": "4b0b79865be36056",
+    "title": "Noetix Robotics Launches Full-Body Version of X-Head 1 Bionic Robot",
+    "link": "https://pandaily.com/noetix-robotics-x-head-1-full-body-bionic-robot",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-12-15T07:18:10.000Z",
+    "fetchedAt": "2026-12-15T09:42:58.076Z",
+    "snippet": "Noetix Robotics launched a full-body version of its X-Head 1 bionic robot, with 30 active degrees of freedom in the head and neck and coordinated speech, expression and gaze.",
+    "images": [
+      "https://cms-image.pandaily.com/1/noetix_49064edf2f.png"
+    ]
+  },
+  {
+    "id": "3d38aa573458143d",
+    "title": "AIsphere Releases PixVerse V7 Video Model With 60-Second Audio-Video Beta and Faster Generation",
+    "link": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-12-15T07:18:08.000Z",
+    "fetchedAt": "2026-12-15T09:42:58.077Z",
+    "snippet": "AIsphere released PixVerse V7, adding a beta mode for up to 60-second continuous audio-video generation, 0.1-second timestamp control and faster generation.",
+    "images": [
+      "https://cms-image.pandaily.com/1/pixverse_39c62de8d7.png"
+    ]
+  },
+  {
+    "id": "2128e750ac2eeee1",
+    "title": "Simplexity Robotics Launches iX Wheeled-Arm Embodied Platform With Modular Force-Controlled Arms",
+    "link": "https://pandaily.com/simplexity-robotics-ix-wheeled-arm-embodied-platform",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-12-15T07:18:06.000Z",
+    "fetchedAt": "2026-12-15T09:42:58.077Z",
+    "snippet": "Simplexity Robotics launched iX, a wheeled-arm embodied platform with 24 active degrees of freedom and modular force-controlled arms, deployed on a supermarket sorting line.",
+    "images": [
+      "https://cms-image.pandaily.com/1/simplexity_8d71e5a5fd.png"
+    ]
+  },
+  {
+    "id": "c02f3f1bd2575298",
+    "title": "Qingcheng.ai Releases DeepSeek Inference Solution on Huawei Ascend 950DT",
+    "link": "https://pandaily.com/qingcheng-ai-deepseek-inference-huawei-ascend-950dt",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-12-15T07:18:04.000Z",
+    "fetchedAt": "2026-12-15T09:42:58.077Z",
+    "snippet": "Qingcheng.ai released a DeepSeek-V4.1-Flash inference solution on eight Huawei Ascend 950DT cards, reporting up to 1,321 output tokens per second for a single request.",
+    "images": [
+      "https://cms-image.pandaily.com/1/qingcheng_6a176d21bb.png"
+    ]
+  },
+  {
+    "id": "1813e4b81aff81b2",
+    "title": "Hygon Unveils DCU-4G Specifications at HAIC 2026 as Sugon Launches scaleX192 Supernode",
+    "link": "https://pandaily.com/hygon-dcu-4g-specifications-haic-2026-sugon-scalex192-supernode",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-12-15T07:18:02.000Z",
+    "fetchedAt": "2026-12-15T09:42:58.077Z",
+    "snippet": "Hygon detailed its DCU-4G accelerator at HAIC 2026, citing 288GB of memory and 7.2TB/s bandwidth, while Sugon launched the scaleX192 supernode with 192 chips per cabinet.",
+    "images": [
+      "https://cms-image.pandaily.com/1/hygon_e42c5747e7.png"
+    ]
+  },
+  {
+    "id": "11a0b0b533c8c8d7",
+    "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+    "link": "https://arxiv.org/abs/2612.19048",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-15T05:00:00.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.984Z",
+    "snippet": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have repo",
+    "images": []
+  },
+  {
+    "id": "887d0973a1a31205",
+    "title": "The Last Mile of Model Safety: Targeted Model Repair",
+    "link": "https://arxiv.org/abs/2612.19057",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-15T05:00:00.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.984Z",
+    "snippet": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to corre",
+    "images": []
+  },
+  {
+    "id": "3c12eb5850af535c",
+    "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+    "link": "https://arxiv.org/abs/2612.19067",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-15T05:00:00.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.984Z",
+    "snippet": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate wit",
+    "images": []
+  },
+  {
+    "id": "9bfc2860922e7dff",
+    "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+    "link": "https://arxiv.org/abs/2612.19157",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-15T05:00:00.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.984Z",
+    "snippet": "arXiv:2612.19157v1 Announce Type: new Abstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale reali",
+    "images": []
+  },
+  {
+    "id": "97e58ce8c76b3274",
+    "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+    "link": "https://arxiv.org/abs/2612.19200",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-15T05:00:00.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.984Z",
+    "snippet": "arXiv:2612.19200v1 Announce Type: new Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-fr",
+    "images": []
+  },
+  {
+    "id": "6f677db7abf52e77",
+    "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+    "link": "https://arxiv.org/abs/2612.19215",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-15T05:00:00.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.984Z",
+    "snippet": "arXiv:2612.19215v1 Announce Type: new Abstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, a",
+    "images": []
+  },
+  {
+    "id": "09e860ce4e8f6abe",
+    "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+    "link": "https://arxiv.org/abs/2612.19228",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-15T05:00:00.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.985Z",
+    "snippet": "arXiv:2612.19228v1 Announce Type: new Abstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token seq",
+    "images": []
+  },
+  {
+    "id": "dfb8955aae544863",
+    "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+    "link": "https://arxiv.org/abs/2612.19234",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-15T05:00:00.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.985Z",
+    "snippet": "arXiv:2612.19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an ",
+    "images": []
+  },
+  {
+    "id": "24a344ddd08ec076",
+    "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+    "link": "https://arxiv.org/abs/2612.19275",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-15T05:00:00.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.985Z",
+    "snippet": "arXiv:2612.19275v1 Announce Type: new Abstract: Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret. We study a common workflow that scores traffic and revie",
+    "images": []
+  },
+  {
+    "id": "213dad14af041d98",
+    "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+    "link": "https://arxiv.org/abs/2612.19276",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2026-12-15T05:00:00.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.985Z",
+    "snippet": "arXiv:2612.19276v1 Announce Type: new Abstract: Predicting T-cell receptor (TCR) recognition of peptide-major histocompatibility complex (pMHC) targets facilitates antigen discovery, vaccine design and immunotherapy. Progress comes from advances in computation",
+    "images": []
+  },
+  {
+    "id": "375f12649ddc4b0c",
+    "title": "Trump gives Xi VIP treatment on opening day of divided G20: our takeaways",
+    "link": "https://www.scmp.com/news/us/diplomacy/article/3378089/trump-gives-xi-vip-treatment-opening-day-divided-g20-our-takeaways",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-12-15T03:08:14.000Z",
+    "fetchedAt": "2026-12-15T09:42:57.245Z",
+    "snippet": "Hosted by US President Donald Trump, the Group of 20 (G20) summit in Miami wrapped its first day on Monday with major divisions on show over Russia’s war with Ukraine, world leaders warning of the risks of artificial intelligence and President Xi Jinping prese",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/7649d1f5-e772-41a0-bd73-4e464c3322f2_2aad228e.jpg?itok=roAMZ3YS&v=1797304092"
+    ]
+  },
+  {
+    "id": "3fd1a83df8ed41ff",
+    "title": "Doubao Work Adds Seed 2.2 Preview Model With Audio Input and Limited-Time Discount",
+    "link": "https://pandaily.com/doubao-work-seed-2-2-preview-audio-input",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-12-15T02:30:43.000Z",
+    "fetchedAt": "2026-12-15T09:42:58.077Z",
+    "snippet": "Doubao Work added Seed 2.2 Preview, which adds audio input over the previous generation, with a limited-time offer that consumes Doubao subscription quota at a 0.05x rate.",
+    "images": [
+      "https://cms-image.pandaily.com/1/doubao_075b821ef2.png"
+    ]
+  },
+  {
+    "id": "435316be597db946",
+    "title": "InSpatio Open-Sources INSPATIO-R2S2R V1.0 Real-to-Sim-to-Real System for Robot Training",
+    "link": "https://pandaily.com/inspatio-r2s2r-open-source-real-to-sim-to-real-robot-training",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-12-15T02:30:40.000Z",
+    "fetchedAt": "2026-12-15T09:42:58.077Z",
+    "snippet": "InSpatio open-sourced INSPATIO-R2S2R V1.0, a real-to-sim-to-real system that trains robot policies on simulation data only, reporting 92% real-robot success on a pick-and-place task.",
+    "images": [
+      "https://cms-image.pandaily.com/1/inspatio_8d673fc643.png"
+    ]
+  },
+  {
+    "id": "d51891232be8b448",
+    "title": "ByteDance's TRAE Launches Agent Team With Role-Based Agents and Cloud Workflows",
+    "link": "https://pandaily.com/bytedance-trae-agent-team-role-based-agents-agent-flow",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-12-15T02:30:37.000Z",
+    "fetchedAt": "2026-12-15T09:42:58.077Z",
+    "snippet": "ByteDance's TRAE launched Agent Team, letting users direct a team assistant that coordinates product, design, development and testing agents through reusable Agent Flow workflows.",
+    "images": [
+      "https://cms-image.pandaily.com/1/trae_04a0841515.png"
+    ]
+  },
+  {
+    "id": "78657f9d44cd5dee",
+    "title": "SenseTime Releases SenseNova 6.9 Flash for 3D Creation, Code-Generated Video and Agent Workflows",
+    "link": "https://pandaily.com/sensetime-sensenova-6-9-flash-3d-creation-code2video",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-12-15T02:30:34.000Z",
+    "fetchedAt": "2026-12-15T09:42:58.077Z",
+    "snippet": "SenseTime released SenseNova 6.9 Flash, a model for 3D scene creation and code-generated video, with API pricing of 1 yuan per million input tokens and 4 yuan per million output tokens.",
+    "images": [
+      "https://cms-image.pandaily.com/1/sensenova_90f1e638af.png"
+    ]
+  },
+  {
+    "id": "0b9996ca02fb2b36",
+    "title": "Hygon Launches Next-Generation DCU-4G AI Accelerator and Supernode System Design, Begins Sampling",
+    "link": "https://pandaily.com/hygon-dcu-4g-ai-accelerator-supernode-sampling",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-12-15T02:30:30.000Z",
+    "fetchedAt": "2026-12-15T09:42:58.077Z",
+    "snippet": "Hygon launched its next-generation DCU-4G AI accelerator and a supernode system design, and has begun providing engineering samples to key customers and ecosystem partners.",
+    "images": [
+      "https://cms-image.pandaily.com/1/hygon_5d634b6e28.png"
+    ]
+  },
+  {
+    "id": "527f38be930e6f10",
+    "title": "New banknotes revealed: a bold fresh look for Europe’s currency",
+    "link": "https://www.scmp.com/news/world/europe/article/3378082/new-banknotes-revealed-bold-fresh-look-europes-currency",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-12-15T02:17:24.000Z",
+    "fetchedAt": "2026-12-15T09:42:57.245Z",
+    "snippet": "Birds, rivers and EU landmarks will ⁠adorn new euro ⁠banknotes in the currency’s biggest ⁠makeover in more than two decades, the European Central Bank said on Monday. The ECB has spent years planning a redesign to make the notes more secure, sustainable and ‌i",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/14c705fd-e69a-4698-bba4-68e439d2e7d9_cdf386a0.jpg?itok=EAmYJmDR&v=1797321506"
+    ]
+  },
+  {
+    "id": "1456ca02349edc98",
+    "title": "Oracle thumbs its nose at AI bears, says it’s &#8216;fully funded’ through 2030 for its AI build-out",
+    "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "source": "TechCrunch AI",
+    "category": "US & Global AI",
+    "publishedAt": "2026-12-15T00:46:47.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.732Z",
+    "snippet": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+    "images": []
+  },
+  {
+    "id": "a677b81219a667f7",
+    "title": "US Congress passes bill to lift ban on supersonic air travel",
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-12-14T23:44:42.000Z",
+    "fetchedAt": "2026-12-15T09:42:57.245Z",
+    "snippet": "US lawmakers on Monday ⁠gave final approval to legislation requiring the government to lift the more than 50-year ban on supersonic air travel over land. The legislation requires the Federal Aviation Administration to write rules ending the ban within two year",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/614d6db7-b150-4df0-8b7a-15c5f532b770_1a1a859e.jpg?itok=IHKkQedN&v=1797294370"
+    ]
+  },
+  {
+    "id": "de4b110132a685db",
+    "title": "Mexican influencer shot dead during Facebook live stream",
+    "link": "https://www.scmp.com/news/world/americas/article/3378070/social-media-influencer-shot-dead-during-live-stream-mexico",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-12-14T21:45:30.000Z",
+    "fetchedAt": "2026-12-15T09:42:57.245Z",
+    "snippet": "A Mexican social media personality was shot and killed during a Facebook live stream in central Mexico over the weekend, authorities said on Monday, the latest in a string of killings of influencers in a country where content creators have increasingly become ",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/0e13df4a-2fdc-4865-9e34-13236cd65b85_5cc96e5f.jpg?itok=NkWMf9T3&v=1797306832"
+    ]
+  },
+  {
+    "id": "53a169497190e189",
+    "title": "How Cold War guardrails can help the US and China contain AI risks",
+    "link": "https://www.scmp.com/opinion/china-opinion/article/3377770/how-cold-war-guardrails-can-help-us-and-china-contain-ai-risks",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-12-14T21:30:05.000Z",
+    "fetchedAt": "2026-12-15T09:42:57.245Z",
+    "snippet": "Artificial intelligence is advancing at breakneck speed. Across the world, autonomous agents are breaking containment, and major tech firms have warned of threats to cryptographic systems protecting sensitive data. Can China and the United States, leaders in f",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/2dcda16f-7fb7-4bc6-bca7-2427a799353e_d6c4fe54.jpg?itok=J-CRUAsu&v=1797227025"
+    ]
+  },
+  {
+    "id": "d85f867b27714b93",
+    "title": "US judge dismisses Justice Department’s latest case against ex-FBI chief Comey",
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3378069/us-judge-dismisses-justice-departments-latest-prosecution-ex-fbi-chief-james-comey",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-12-14T21:04:50.000Z",
+    "fetchedAt": "2026-12-15T09:42:57.245Z",
+    "snippet": "A federal judge dismissed on Monday the US Justice Department’s case accusing former FBI director James Comey of leaking classified information in 2016, for now ending the latest case against a long-time antagonist of President Donald Trump. US District Judge ",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/0bd4a762-557e-48ae-a784-ffad793c6a4a_20840f37.jpg?itok=lDKWdqFz&v=1797305791"
+    ]
+  },
+  {
+    "id": "0901d4c12118036f",
+    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+    "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "source": "TechCrunch AI",
+    "category": "US & Global AI",
+    "publishedAt": "2026-12-14T20:41:52.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.733Z",
+    "snippet": "Perplexity's pivot to enterprise AI is working.",
+    "images": []
+  },
+  {
+    "id": "292f09426e8060fa",
+    "title": "Saudi coalition says it intercepted missile fired at Riyadh in latest attack",
+    "link": "https://www.scmp.com/news/world/middle-east/article/3378066/saudi-led-coalition-thwarts-houthi-drone-attack-riyadh-tower",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-12-14T20:30:25.000Z",
+    "fetchedAt": "2026-12-15T09:42:57.245Z",
+    "snippet": "The Saudi-led coalition fighting Yemen’s Houthis said on Tuesday it had intercepted a ballistic missile fired by the Iran-backed group at Riyadh. “Air defences intercepted and destroyed a ballistic missile launched by the terrorist Houthi militia toward Riyadh",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/f7fa963a-e5db-4800-9dee-6080367b0333_0f468367.jpg?itok=6iSY4HpD&v=1797298306"
+    ]
+  },
+  {
+    "id": "8d6768e350b44210",
+    "title": "Ticket price to see The Last Supper rises after renovation",
+    "link": "https://www.scmp.com/news/world/europe/article/3378065/ticket-price-see-leonardo-da-vincis-last-supper-painting-raised-after-renovation",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-12-14T20:20:08.000Z",
+    "fetchedAt": "2026-12-15T09:42:57.245Z",
+    "snippet": "An entry ticket to see Leonardo da Vinci’s The Last Supper will cost €25 (US$27) following a renovation of the former refectory in Milan that houses the renowned Renaissance painting, the site’s operator said on Monday. That would make it one of the most expen",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/2429ffac-e809-4c0e-9235-0fa9389a2feb_c052db71.jpg?itok=tx18D6Ie&v=1797279189"
+    ]
+  },
+  {
+    "id": "7263c93b6289e332",
+    "title": "Intel Nova Lake CPUs unlock native DDR5-8000, but 32GB kits start at $710",
+    "link": "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2026-12-14T20:00:00.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.945Z",
+    "snippet": "Leaked motherboard diagram suggests next-generation Intel Nova Lake desktop processors will natively support DDR5-8000, meaning memory could easily cost more than the flagship SKU.",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/3U8RCGCgwv4PQ2QjGwZZeD-1920-80.jpg"
+    ]
+  },
+  {
+    "id": "dcc1cb2f6c5d97c9",
+    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+    "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "source": "TechCrunch AI",
+    "category": "US & Global AI",
+    "publishedAt": "2026-12-14T19:38:11.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.733Z",
+    "snippet": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+    "images": []
+  },
+  {
+    "id": "f343a62f3a02a04d",
+    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+    "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+    "source": "TechCrunch AI",
+    "category": "US & Global AI",
+    "publishedAt": "2026-12-14T19:32:28.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.733Z",
+    "snippet": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+    "images": []
+  },
+  {
+    "id": "d9b80559d99e5bb0",
+    "title": "Bipartisan SAFE and TRACE bills target AI with strict developer liability",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2026-12-14T18:23:09.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.945Z",
+    "snippet": "The pair of U.S. bipartisan bills, SAFE AI and TRACE Acts, both seek to begin tighter regulation over AI models in the nation, with controversial proposals in tow.",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/Cq74ELvqpv3avWPqyVc3TF-1920-80.jpg"
+    ]
+  },
+  {
+    "id": "5c1165fe4085cbf6",
+    "title": "The AI clone economy",
+    "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "source": "MIT Technology Review",
+    "category": "US & Global AI",
+    "publishedAt": "2026-12-14T18:07:49.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.768Z",
+    "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who",
+    "images": []
+  },
+  {
+    "id": "e2f5393358c4188f",
+    "title": "The free Gemini Agent begins rolling out in Gemini app today",
+    "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+    "source": "Ars Technica AI",
+    "category": "US & Global AI",
+    "publishedAt": "2026-12-14T17:00:04.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.809Z",
+    "snippet": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+    "images": [
+      "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
+      "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-500x500.jpg"
+    ]
+  },
+  {
+    "id": "2157d783da454dbe",
+    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+    "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+    "source": "TechCrunch AI",
+    "category": "US & Global AI",
+    "publishedAt": "2026-12-14T17:00:00.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.733Z",
+    "snippet": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+    "images": []
+  },
+  {
+    "id": "49cbfa6a258341c9",
+    "title": "Google’s new Gemini agent takes on Muse and Instinct",
+    "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "source": "TechCrunch AI",
+    "category": "US & Global AI",
+    "publishedAt": "2026-12-14T17:00:00.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.733Z",
+    "snippet": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+    "images": []
+  },
+  {
+    "id": "209e41e0a460b4ec",
+    "title": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2026-12-14T15:37:18.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.945Z",
+    "snippet": "Larger CoWoS packages, advanced HBM base dies, and vertically integrated memory enable unprecedented bandwidth for future AI accelerators.",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/inTV4E9jtaMqHhZ3wYhZrV-1920-80.jpg",
+      "https://cdn.mos.cms.futurecdn.net/5K9aH4Q8sBCbQSYVUT5Ps6-1920-80.jpg"
+    ]
+  },
+  {
+    "id": "f9b044b57cc4cf86",
+    "title": "Wikipedia owner says hardware costs have tripled in one year, pushing $13 million",
+    "link": "https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2026-12-14T14:47:31.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.945Z",
+    "snippet": "Wikimedia estimates a tripling in hardware costs due to the AI data center craze.",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/gNERAMxuxSFUifZK5UjHqV-1920-80.jpg"
+    ]
+  },
+  {
+    "id": "161b80c07bf0790b",
+    "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+    "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+    "source": "MIT Technology Review",
+    "category": "US & Global AI",
+    "publishedAt": "2026-12-14T13:10:00.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.769Z",
+    "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars eac",
+    "images": [
+      "https://wp.technologyreview.com/wp-content/uploads/2026/06/Modular-System_Full.jpg?w=840"
+    ]
+  },
+  {
+    "id": "3f6b19455d5204fa",
+    "title": "Sapphire Japan warns that AMD Radeon graphics card prices will get another hike soon",
+    "link": "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2026-12-14T12:26:39.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.946Z",
+    "snippet": "Sapphire Japan has dropped a heavy hint to suggest that its Radeon graphics card prices are set to rise again soon.",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/UWr7BgJL7qhyQU52YK8th3-1920-80.jpg",
+      "https://cdn.mos.cms.futurecdn.net/hCRDhcHxPjRaWAdjzd4Mb3-1920-80.jpg"
+    ]
+  },
+  {
+    "id": "d77f3bd5cf967799",
+    "title": "Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually ‘much lower’ than 10%, but warns AI is still unpredictable",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-ceo-dario-amodei-says-the-risk-of-human-extinction-from-ai-is-actually-much-lower-than-10-percent-but-warns-ai-is-still-unpredictable-claims-rival-tech-leaders-treat-safety-like-a-simple-bug-to-fix-and-calls-for-regulatory-speed-limit",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2026-12-14T12:18:07.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.946Z",
+    "snippet": "In an interview with CBS' 60 Minutes program, Anthropic CEO Dario Amodei shared his belief that AI has a \"much lower\" than 10% chance of eliminating the human race, but that government regulation needs to be better.",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/oAF8dnzAbNgdLpPLiXejEZ-1920-80.jpg"
+    ]
+  },
+  {
+    "id": "c73b56e6a9e6f7bd",
+    "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+    "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+    "source": "Ars Technica AI",
+    "category": "US & Global AI",
+    "publishedAt": "2026-12-14T12:00:59.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.810Z",
+    "snippet": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+    "images": [
+      "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
+      "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-500x500-1796667536.jpg"
+    ]
+  },
+  {
+    "id": "b3d8804a7339663f",
+    "title": "Corsair accidentally sends customer $658 worth of RAM instead of $50 light enhancement kit",
+    "link": "https://www.tomshardware.com/pc-components/ddr5/corsair-accidentally-sends-customer-usd658-worth-of-ram-instead-of-usd50-light-enhancement-kit-pc-builder-bought-dummy-rgb-lighting-to-spice-up-rig-hits-the-jackpot",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2026-12-14T11:45:47.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.946Z",
+    "snippet": "A Reddit user originally ordered $50 of RGB lights for RAM slots from Corsair, but got the real deal instead as RAM prices stay ludicrous",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/zWqese8QbnmrKArSapTaHA-1920-80.jpg",
+      "https://cdn.mos.cms.futurecdn.net/iuWtYLy7C7pCmPF3txTyjb-1920-80.jpg",
+      "https://cdn.mos.cms.futurecdn.net/3Q2xp7fe4rxgbarbMWGHJ6-1920-80.jpg"
+    ]
+  },
+  {
+    "id": "f5f36609ec733226",
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "source": "MIT Technology Review",
+    "category": "US & Global AI",
+    "publishedAt": "2026-12-14T10:00:00.000Z",
+    "fetchedAt": "2026-12-15T09:42:56.769Z",
+    "snippet": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those d",
+    "images": []
+  },
+  {
     "id": "7d1bd12a736a92f3",
     "title": "HIT Shenzhen-Led Team Releases HumanoidDojo Benchmark for Humanoid Whole-Body Loco-Manipulation",
     "link": "https://pandaily.com/hit-shenzhen-humanoiddojo-humanoid-whole-body-loco-manipulation-benchmark",
@@ -10,7 +615,12 @@
     "snippet": "A HIT Shenzhen-led team and 14 partner institutions released HumanoidDojo, a humanoid whole-body loco-manipulation benchmark with 56 tasks and 2,800 demonstration episodes.",
     "images": [
       "https://cms-image.pandaily.com/1/dojo_632f08109e.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "758eb59499fa9c00",
@@ -23,7 +633,12 @@
     "snippet": "iSoftStone and Huawei launched an agent appliance built on Huawei's MindAgent, combining Ascend 950-series servers with an openEuler-based AI operating system and CANN.",
     "images": [
       "https://cms-image.pandaily.com/1/mindagent_8a661ac8d9.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "08f63df549a53459",
@@ -36,7 +651,12 @@
     "snippet": "Hypervolve introduced M-RSI, a dual-loop recursive self-improvement paradigm, released a self-evolving research system and open-sourced the RSI-Compass benchmark.",
     "images": [
       "https://cms-image.pandaily.com/1/hypervolve_9e04cc554d.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "7803e1f0709306e8",
@@ -49,7 +669,12 @@
     "snippet": "MiniMax added a self-hosted DeepSeek-V4.1-Flash to all M Plan tiers, pairing M4 as coordinator with DeepSeek Flash as worker on tasks that can be split up.",
     "images": [
       "https://cms-image.pandaily.com/1/minimax_5cd0057459.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "095ed28abf72dc2d",
@@ -62,7 +687,12 @@
     "snippet": "Prime Minister Andy Burnham arrived in Miami on Sunday hoping to win Britain a leading role in persuading nations to agree rules to better control artificial intelligence (AI) at a Group of 20 (G20) meeting where he will need to keep the more regulation-averse",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/25516713-5d7d-4a1f-b45e-6831eb574107_0053654b.jpg?itok=UNWmNyfG&v=1797199262"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "2ba4092cdbee2516",
@@ -73,7 +703,12 @@
     "publishedAt": "2026-12-13T21:51:05.000Z",
     "fetchedAt": "2026-12-14T03:28:22.744Z",
     "snippet": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "9aebc88b94469618",
@@ -84,7 +719,12 @@
     "publishedAt": "2026-12-13T19:33:17.000Z",
     "fetchedAt": "2026-12-14T03:28:22.746Z",
     "snippet": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "89fd3eb05178e41a",
@@ -97,7 +737,12 @@
     "snippet": "In 2028, F1 teams can finally use GPUs and machine learning to speed up aerodynamics simulations.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/E7qLydzMxng8h7L6C6FnYh-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "fc60e4f1c3b263c0",
@@ -110,7 +755,12 @@
     "snippet": "Virginia Giuffre alleged that Andrew Mountbatten-Windsor had “been with so many girls sent by Jeffrey [Epstein]” in newly released interview tapes, as the lawyer from her civil case claimed there are more survivors “leading her to” the former prince. The alleg",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/623629b8-377a-42bf-ab51-2eda55815714_0de49751.jpg?itok=s8xJ1Bd_&v=1797189339"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "f06c33f736f6db90",
@@ -120,10 +770,15 @@
     "category": "China AI",
     "publishedAt": "2026-12-13T17:26:19.000Z",
     "fetchedAt": "2026-12-14T03:28:23.538Z",
-    "snippet": "Israeli Prime Minister Gadi Eisenkot said his new government will launch an inquiry Monday into security failures behind the October 7, 2023 Hamas attacks, a step long opposed by predecessor Benjamin Netanyahu. In a telephone call with Supreme Court President ",
+    "snippet": "Israeli Prime Minister Gadi Eisenkot said his new government will launch an inquiry Monday into security failures behind the October 7, 2023 Hamas attacks, a step long opposed by predecessor Benjamin Netanyahu. In a telephone call with Supreme Court President",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/31ab8607-1e12-4b03-9fcd-37cac96c05c5_3d5934e9.jpg?itok=AW9EdL9I&v=1797215138"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "d69ed9aed0e7f193",
@@ -133,10 +788,15 @@
     "category": "China AI",
     "publishedAt": "2026-12-13T16:30:32.000Z",
     "fetchedAt": "2026-12-14T03:28:23.538Z",
-    "snippet": "US actor Lee Majors, who starred in the 1970s cult television series The Six Million Dollar Man, has died. He was 87. Majors, who also played the title character in the action series The Fall Guy, died “peacefully” on Saturday, his wife Faith Majors said. The ",
+    "snippet": "US actor Lee Majors, who starred in the 1970s cult television series The Six Million Dollar Man, has died. He was 87. Majors, who also played the title character in the action series The Fall Guy, died “peacefully” on Saturday, his wife Faith Majors said. The",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/c9cd6721-36bc-4237-8e83-0e91a6355943_e24b9f8c.jpg?itok=jn7j-dZi&v=1797211108"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "7fd58611567f0ffb",
@@ -153,7 +813,12 @@
       "https://cdn.mos.cms.futurecdn.net/SLfirPjGz9AgHF3xmYygAf-1920-80.png",
       "https://cdn.mos.cms.futurecdn.net/YDStQyoQrUWa6NxwiSNNEf-1920-80.png",
       "https://cdn.mos.cms.futurecdn.net/UWAQnzQJoxUcmbF6MdgNEf-1920-80.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "f3caf638041cbd71",
@@ -164,7 +829,12 @@
     "publishedAt": "2026-12-13T16:00:00.000Z",
     "fetchedAt": "2026-12-14T03:28:22.746Z",
     "snippet": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "3b965c9143c4b1f4",
@@ -177,7 +847,12 @@
     "snippet": "A stalled robotaxi rider declared 'OMG, I'm being held hostage by a cat!' in a video clip that struck Elon Musk's funny bone.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/TPCEbrppPQ8xUSEKy9Y9g5-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "2b733e8531330381",
@@ -190,7 +865,12 @@
     "snippet": "Seven people, including a police officer, were injured in an attack on the streets of Vienna this weekend, police in the Austrian capital reported on Sunday, raising the number from the four reported previously. On Saturday, Vienna police shot and killed a 22-",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/a8072b82-e355-4f48-a7d0-5838a958a0c1_ca9b4892.jpg?itok=2tjfRAGh&v=1797182172"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "a6f11151e3155c47",
@@ -201,7 +881,12 @@
     "publishedAt": "2026-12-13T15:00:00.000Z",
     "fetchedAt": "2026-12-14T03:28:22.746Z",
     "snippet": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "4689fa39260e8771",
@@ -216,7 +901,12 @@
       "https://cdn.mos.cms.futurecdn.net/64kxSL6F59MrqLZY6HXtK3-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/3PfDrWMQZE9s59iWxziUJ3-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/iQrqy74ZFk5RQTcyFZSBD3-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "eafad59fff5de9a3",
@@ -229,7 +919,12 @@
     "snippet": "City defense game Kyiv 2027 is scheduled for launch at the end of 2027.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "29e6693314d00ecc",
@@ -243,7 +938,12 @@
     "images": [
       "https://cdn.mos.cms.futurecdn.net/6awhKemRATsMiUeni67HoW-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/54HYx4sbxconTJNYfHCFpW-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "2e1407cf1caa28dc",
@@ -257,7 +957,12 @@
     "images": [
       "https://cdn.mos.cms.futurecdn.net/RSn2ANs3fmrEwYFfVNm3fg-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/TAQvLPdx4zxw5c4J8KQCvN-1920-80.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "079e02875b6eff48",
@@ -270,7 +975,12 @@
     "snippet": "Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/ANu9aBzADbe49opeKu4gnP-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "63da719c75288c56",
@@ -287,7 +997,12 @@
       "https://cdn.mos.cms.futurecdn.net/HVeg5AmCFB8GqoqBqvSnfN-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/ML5ZC3K5YUK8T8efmpKJYN-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/Wu2zrbo2MFBVYhSriaCMQN-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "50f5a939c8bab68b",
@@ -301,7 +1016,12 @@
     "images": [
       "https://cdn.mos.cms.futurecdn.net/HyjkjW3DdAhTdeC82Qiz7Q-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/6bhgVsPKR246XUt2NUMJ6U-1920-80.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "36b47a0eb80796e3",
@@ -314,7 +1034,12 @@
     "snippet": "The Shanghai Innovation Institute open-sourced ETA0-27B, an embodied agent model that controls robot arms through five primitives in an observe, think, act and verify loop.",
     "images": [
       "https://cms-image.pandaily.com/1/eta0_7526a048cb.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "1eac20ca4a15bfef",
@@ -327,7 +1052,12 @@
     "snippet": "Peking University's DAGroup released PyRUA-Coder 1.0, an open 27B robot-use agent trained in simulation that writes Python as its actions and runs on an unseen dual-arm Franka.",
     "images": [
       "https://cms-image.pandaily.com/1/pyrua_8b06a6fe45.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "546dd95cce019e13",
@@ -340,7 +1070,12 @@
     "snippet": "Resnics lit up its Stargate-C3000 DPU smartNIC chip in Hangzhou, which it describes as fully domestic and built on a domestic 28nm process with dual 100G ports.",
     "images": [
       "https://cms-image.pandaily.com/1/c3000_1f2fbb1608.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "086102bb548dec70",
@@ -353,7 +1088,12 @@
     "snippet": "Hengyi Era unveiled its Changfeng RISC-V CPU for data centers and AI agent workloads, reporting over 25 SPECint2006 points per GHz for a single core.",
     "images": [
       "https://cms-image.pandaily.com/1/changfeng_9a3ed29365.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "acf5040a0a444e8c",
@@ -366,7 +1106,12 @@
     "snippet": "openJiuwen's CoRSI team released FAST-Evolve, whose EvoTrias plugin splits search control, candidate generation and evaluation across coding agents such as Claude Code.",
     "images": [
       "https://cms-image.pandaily.com/1/fast_ce96cb373e.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "5bf3ab2facbba484",
@@ -5126,886 +5871,6 @@
     "images": [
       "https://cdn.mos.cms.futurecdn.net/44Wyn4aPnJiSWhPaQSPz9-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/RZiWuzR4HNRoJJYAbkWDRX-1920-80.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "d23a1a923b65dc5b",
-    "title": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-05T12:11:43.000Z",
-    "fetchedAt": "2026-12-05T20:01:46.935Z",
-    "snippet": "More than 600,000 Russian troops have been killed in Ukraine since Moscow launched its full-scale invasion nearly five years ago, the head of the UK’s foreign intelligence agency said Saturday. Those are part of over 1.6 million casualties Russia has suffered",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/4a751397-f046-41e3-80cd-d312de1e4fb2_e3832939.jpg?itok=R3X_FLF7&v=1796472692"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "07099cc300606502",
-    "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
-    "link": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-05T12:00:00.000Z",
-    "fetchedAt": "2026-12-05T20:01:46.507Z",
-    "snippet": "The pipeline feeding xAI's Colossus 2 data center vented 219 tonnes of natural gas to the atmosphere, as loss of air pressure in safety systems triggered emergency discharge",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/B7hqdFSaj86RQFLWofVmGo-1920-80.jpg",
-      "https://cdn.mos.cms.futurecdn.net/Vh4nY3pMCcmra2ymXah9S7-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "ba1a4972e0a2cfff",
-    "title": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
-    "link": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-05T11:30:00.000Z",
-    "fetchedAt": "2026-12-05T20:01:46.507Z",
-    "snippet": "Micron CEO admits that the company has largely exited mobile 3D NAND market and is now focused entirely on data center SSDs.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/WTvZgSjoaa4tWDcMHV5ZQD-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "993604e256bb1a25",
-    "title": "How US and China tech sell-offs are different and the same",
-    "link": "https://www.scmp.com/opinion/china-opinion/article/3376624/how-us-and-china-tech-sell-offs-are-different-and-same",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-05T08:30:09.000Z",
-    "fetchedAt": "2026-12-05T20:01:46.935Z",
-    "snippet": "Is China’s stock market a guide for what US equity investors can expect from the artificial intelligence trade? After a run of blockbuster returns, investors everywhere are growing increasingly nervous about the pace of AI-related investment. A sudden correcti",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/561637a8-0448-4700-b495-18cf2d84a365_45db55b8.jpg?itok=-gEBpTmz&v=1796353139"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "9c1a27a1ec61d0c6",
-    "title": "Dreamina Launches Desktop Client for Professional Video Creators",
-    "link": "https://pandaily.com/dreamina-desktop-client-professional-video-creators",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-12-05T07:39:28.000Z",
-    "fetchedAt": "2026-12-05T20:01:46.473Z",
-    "snippet": "Dreamina launched a Windows and macOS desktop client for professional video creators, connecting to Feishu, Baidu Netdisk, ComfyUI, and Blender with local import and automatic archiving.",
-    "images": [
-      "https://cms-image.pandaily.com/1/dreamina_desktop_2e422ed273.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "c4e32c6d1a7a4630",
-    "title": "JCET Unveils XDIPE Photoelectric Integration Packaging Platform at APDC",
-    "link": "https://pandaily.com/jcet-xdipe-photoelectric-integration-packaging-platform",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-12-05T07:39:19.000Z",
-    "fetchedAt": "2026-12-05T20:01:46.473Z",
-    "snippet": "JCET unveiled XDIPE at APDC, saying XDIPE-B finished multi-batch 3.2T optical-engine delivery for three unnamed customers; 6.4T and 7.2T remain joint development, with XDFOI in small-batch production.",
-    "images": [
-      "https://cms-image.pandaily.com/1/jcet_xdipe_cc379b7495.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "4da1883cbff8839a",
-    "title": "Huawei Indoor Digital Base Station Meets CAICT 5G-A Ambient IoT Trial Metrics",
-    "link": "https://pandaily.com/huawei-indoor-digital-base-station-caict-5g-a-ambient-iot-trial",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-12-05T07:39:10.000Z",
-    "fetchedAt": "2026-12-05T20:01:46.473Z",
-    "snippet": "Huawei's indoor digital base station met 3GPP R19 Ambient IoT metrics in a CAICT 5G-A trial: 900 MHz, 38 dBm, LOS inventory to 51 meters, and 100% multi-tag success as pre-commercial verification.",
-    "images": [
-      "https://cms-image.pandaily.com/1/huawei_ambient_b2939ea8b7.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "c9846e2526c43b5f",
-    "title": "Xiaomi Open-Sources Xiaomi-Robotics-U1 Multi-View Generation and Editing Model",
-    "link": "https://pandaily.com/xiaomi-robotics-u1-open-source-multi-view-generation-editing",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-12-05T07:39:00.000Z",
-    "fetchedAt": "2026-12-05T20:01:46.473Z",
-    "snippet": "Xiaomi open-sourced Xiaomi-Robotics-U1, a 34B autoregressive multi-view generation and editing model under Apache-2.0, with ScanAR and official XR-1 OOD success from 11.1% to 82.2%.",
-    "images": [
-      "https://cms-image.pandaily.com/1/xiaomi_u1_bca91064ac.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "b7df6777f05d2640",
-    "title": "US immigration agent shoots man in Texas, leaving him in critical surgery",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376965/us-immigration-agent-shoots-man-texas-leaving-him-critical-surgery",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-05T06:08:20.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.834Z",
-    "snippet": "A US Immigration and Customs Enforcement (ICE) agent shot and wounded a man in San Antonio, Texas, on Friday, authorities said, the latest in a string of such shootings across the US as agents ‌carry out President Donald Trump’s mass deportation drive. Two age",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/2ebc5008-5ed9-462d-9cdd-d7640b1e8722_cbd1875f.jpg?itok=dzy1sSfE&v=1796450894"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "2a126603d5615405",
-    "title": "Trump picks UN envoy Mike Waltz as his new White House press secretary",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-05T05:17:26.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.834Z",
-    "snippet": "President Donald Trump said United Nations Ambassador Mike Waltz, who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, would be the next White House press secret",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/74f85c4d-042a-4ec5-bc18-58a62f86e643_1a36f246.jpg?itok=Zm74xXyX&v=1796447836"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "600b980814c22b4e",
-    "title": "Geek+ Begins Batch Shipment of Gino 1 for Warehouse Site Validation",
-    "link": "https://pandaily.com/geekplus-gino-1-batch-shipment-warehouse-validation",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-12-05T03:22:31.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.453Z",
-    "snippet": "Geek+ said Gino 1 is entering batch shipment for full-scenario warehouse validation; the company has not disclosed this batch’s quantity or customer names, Sina Tech reported.",
-    "images": [
-      "https://cms-image.pandaily.com/1/gino1_429de6b3f8.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "d2311e3fd7911b57",
-    "title": "ModelBest and OpenBMB Open-Source MiniCPM5-15B-A2.5B for On-Device Agents",
-    "link": "https://pandaily.com/modelbest-openbmb-minicpm5-15b-a2-5b-on-device",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-12-05T03:22:09.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.454Z",
-    "snippet": "ModelBest and OpenBMB open-sourced MiniCPM5-15B-A2.5B, a 15B MoE with 2.5B activated per token for on-device agents, under Apache-2.0 on Hugging Face and ModelScope.",
-    "images": [
-      "https://cms-image.pandaily.com/1/minicpm5_994bd49c57.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "ccdad9cdcb269e64",
-    "title": "Douyin Open Platform Releases Official douyin-open-cli and Agent Skill",
-    "link": "https://pandaily.com/douyin-open-platform-douyin-open-cli-agent-skill",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-12-05T03:21:59.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.454Z",
-    "snippet": "Douyin Open Platform released official douyin-open-cli and an Agent Skill so agents can work with authorized Douyin accounts after QR-code login, with writes requiring confirmation.",
-    "images": [
-      "https://cms-image.pandaily.com/1/douyin_cli_e9ba752cc0.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "73ba125a11a3559d",
-    "title": "Trump renames California forest after John Wayne following airport removal",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376952/trump-renames-california-forest-after-john-wayne-following-airport-removal",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-05T03:15:48.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.834Z",
-    "snippet": "President Donald Trump signed an executive order on Friday renaming a national forest in Southern California to honour John Wayne, days after the late actor’s name was removed from an airport in the state. Southern California’s Orange county voted on Tuesday t",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/6a5e6c9d-4023-4613-80e5-6cab2f1352cb_d80091d8.jpg?itok=qHdSeMWE&v=1796440538"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "2d01d9d4d939b079",
-    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-05T01:29:08.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.415Z",
-    "snippet": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "6a7509e9fd566c85",
-    "title": "8 dead in Pakistan, 14 injured as militants seize hostages at mining camp",
-    "link": "https://www.scmp.com/news/asia/south-asia/article/3376945/militants-take-hostages-pakistan-mining-camp-raid-including-foreigners",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-05T01:07:57.000Z",
-    "fetchedAt": "2026-12-05T20:01:46.936Z",
-    "snippet": "Four civilians, a member of the security forces and three militants were killed after gunmen attacked a camp at a copper and gold mining project in the southwestern Pakistani province of Balochistan, a top government official said on Saturday. About two dozen",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/0ccda834-8c1b-4742-b5a4-6e0b9348004a_a01c7b26.jpg?itok=tovBie3C&v=1796463672"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "152e8bf62871b8f1",
-    "title": "US F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-05T00:46:02.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.834Z",
-    "snippet": "President Donald Trump said on Friday that an F-16 fighter jet crashed in the Middle East but the pilot was “fine” and in “great shape”. The president, however, said it was unclear exactly what happened to the plane, whether it was shot down or had mechanical",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/7c5eec73-c1c2-42c2-9f77-59c21214f7df_66c083fb.jpg?itok=HCgtxsSS&v=1796431552"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "9a815ab7c27a42bf",
-    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-05T00:14:47.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.417Z",
-    "snippet": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "896ce54e4ef2aa0a",
-    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-04T22:07:35.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.417Z",
-    "snippet": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "c85497e60943783f",
-    "title": "Intel’s Nova Lake processors will not require new CPU cooler",
-    "link": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-04T21:30:00.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.572Z",
-    "snippet": "Intel's next-generation chips will require a new motherboard, but manufacturers are confirming that existing LGA 1851-compatible coolers will support Nova Lake.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/mPLeYQKmwFYAvaM68oVSb7-1920-80.jpg",
-      "https://cdn.mos.cms.futurecdn.net/Xh2MupWrRjJPiLLuopmKRB-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "2c0715af78b8f037",
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-04T21:02:42.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.418Z",
-    "snippet": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "3328db2f8a671b0d",
-    "title": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
-    "link": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-04T21:00:00.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.572Z",
-    "snippet": "Sogen Handa said that they built the website as a form of social activism.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/ggTmmFBapbhz9HsKxnu2ej-1920-80.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "dd57cab013f0473c",
-    "title": "Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers",
-    "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-04T20:44:46.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.572Z",
-    "snippet": "The Kioxia CD9P-R 7.68TB E3.S data center SSD beats its rated speeds and holds a steady write rate, though sequential writes cap near 7.2 GB/s.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/DXH9e4KkprEfkgFszMFEoQ-1920-80.jpg",
-      "https://cdn.mos.cms.futurecdn.net/iiEXxiaNA2w8p5EDybK7sQ-1920-80.jpg",
-      "https://cdn.mos.cms.futurecdn.net/s5DwFjostw8sugnyH7yUYQ-1920-80.jpg",
-      "https://cdn.mos.cms.futurecdn.net/AtNXBowUgKfoHB9a6vn5uF-1920-80.png",
-      "https://cdn.mos.cms.futurecdn.net/8ucFAgt2DKYPwCZuxWEW2G-1920-80.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "8f9e31c3560953c3",
-    "title": "Putin set to skip Trump-hosted G20 summit in Florida",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376940/putin-set-skip-trump-hosted-g20-summit-florida",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-04T20:44:14.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.834Z",
-    "snippet": "US President Donald Trump said on Friday that Russian leader Vladimir Putin was not expected to attend the G20 summit in Florida this month, with Moscow announcing its foreign minister would lead the Russian delegation instead. Putin’s likely no-show a month a",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/809c85b4-0c1e-451e-aa82-0e5acda9c0c2_2d6cbcb3.jpg?itok=hzKEsLoo&v=1796417050"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "0d3f6db49102ba2d",
-    "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-    "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-    "source": "Ars Technica AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-04T20:37:49.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.669Z",
-    "snippet": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-    "images": [
-      "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
-      "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-500x500.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "0c727aba035cd09b",
-    "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376937/trump-adviser-turned-critic-john-bolton-gets-6-months-prison",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-04T19:05:44.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.835Z",
-    "snippet": "John Bolton, a former national security adviser to Donald Trump who later became a persistent critic of the US president, was sentenced to six months in federal prison on Friday for illegally retaining classified information to prepare a memoir. US District Ju",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/66e7ccfe-b4a8-422b-b8c7-a8e2b3654528_959e0233.jpg?itok=fWd3EUTQ&v=1796417949"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "a9d5ab4bd53b35e5",
-    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-    "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-04T18:52:15.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.418Z",
-    "snippet": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "be6c9c68bf0fd31a",
-    "title": "Christine Lagarde elected as next World Economic Forum chair",
-    "link": "https://www.scmp.com/news/world/europe/article/3376936/christine-lagarde-elected-next-world-economic-forum-chair",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-04T18:50:35.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.835Z",
-    "snippet": "The World Economic Forum (WEF) on Friday chose outgoing ⁠European Central Bank chief Christine Lagarde as ⁠its next chair, handing command of the forum’s ⁠annual gathering in Davos to a consummate insider of the world’s business and political elites. The WEF s",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/ddfd9221-7974-41c8-9b26-b203d943fa5b_1b569d04.jpg?itok=1PLJry5U&v=1796417723"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "4222f85ba6344a96",
-    "title": "US judge allows Kennedy Centre to close for Trump’s renovations",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376934/us-judge-allows-kennedy-centre-close-trumps-renovations",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-04T18:16:23.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.835Z",
-    "snippet": "A ⁠federal judge in Washington on ⁠Friday allowed the board of the ⁠John F. Kennedy Centre for the Performing Arts to close the venue’s main building for renovations, a victory for US President Donald Trump as he seeks to leave a lasting architectural mark on",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/d094be5b-a4a9-4000-bae7-e2d849969bc8_11351c8d.jpg?itok=wI1Uye9Q&v=1796408176"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "89d6e9157b503eb3",
-    "title": "Plane drops ‘independence’ leaflets – and mashed potato – over Cuba",
-    "link": "https://www.scmp.com/news/world/americas/article/3376933/planes-drop-leaflets-over-cubas-havana-calling-free-elections",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-04T17:46:23.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.835Z",
-    "snippet": "A small plane with a heart and a peace symbol painted on its wings dropped packets of instant mashed potatoes and leaflets calling for the “independence” of Cubans over the capital Havana on Friday. A State Department official said that “there was no US govern",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/34aec017-4e1f-4306-9069-6d48fbf92738_66b5feff.jpg?itok=o5jxa6Nh&v=1796419251"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "f3afac02d0265723",
-    "title": "Rockstar submits GTA 6 and previously unseen archive of game’s creation to National Library of France on a hard drive",
-    "link": "https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-04T17:15:00.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.574Z",
-    "snippet": "Rockstar donated a hard drive containing the documentation of how it built GTA VI over eight years, including design files and unreleased working versions of the game.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/JBoMqFsHXVdepshijzND6G-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "86b5c212b252c7ab",
-    "title": "Lego is finally selling the SMART Brick alone for $30",
-    "link": "https://www.tomshardware.com/tech-industry/lego-is-finally-selling-the-smart-brick-alone-for-usd30-including-an-all-in-one-activator-81-piece-set-with-a-smart-brick-and-charger-for-usd40",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-04T15:45:00.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.574Z",
-    "snippet": "The LEGO SMART Brick you previously only get through dedicated sets is available as a standalone product next year.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/oAxWGjsWSQwc8ZFeAHbGYQ-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "5e04033e99584cd7",
-    "title": "Intel Foundry customers mulling equity investments, CFO reveals",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-04T15:30:00.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.574Z",
-    "snippet": "Intel is set to tangibly increase CapEx spending on new production capacity as some customers are mulling to make equity investments in the company to secure production capacity in the future.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/sc4jMRDcUQARDogxU6vbKM-1920-80.jpg",
-      "https://cdn.mos.cms.futurecdn.net/p2QqhVFP7dTRWfeVBCYBYV-1920-80.jpg",
-      "https://cdn.mos.cms.futurecdn.net/kuAJPg4yFzghwc5yHjFc6P-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "42b811eb685821ab",
-    "title": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops",
-    "link": "https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-04T14:45:00.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.575Z",
-    "snippet": "As Valve struggles to stock its Steam Deck due to ongoing supply chain problems, AMD has rereleased its APU as the Ryzen 5 7525U for budget laptops.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/YZyzJanYmorEVRZ5yxqfwX-1920-80.jpg",
-      "https://cdn.mos.cms.futurecdn.net/Bseddzferx8T3tHo92o5og-1920-80.jpg",
-      "https://cdn.mos.cms.futurecdn.net/MhrDrM8cQoosEu4BcHkNGb-1920-80.jpg",
-      "https://cdn.mos.cms.futurecdn.net/Z8M6L6WQP9EJ3ob8WDGjZK-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "bfca4d06449696b5",
-    "title": "US senators grill Jensen Huang on chip smuggling during brutal hearing",
-    "link": "https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-04T14:16:19.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.575Z",
-    "snippet": "Jensen Huang stood in front of the U.S. Senate Banking committee as they investigated the allegations of chip smuggling into China.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/KWuz3gxFWkGVHapXjGyBGo-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "f4536e5d977ce38d",
-    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-    "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-    "source": "MIT Technology Review",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-04T13:10:00.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.469Z",
-    "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Ear",
-    "images": [
-      "https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "de40e4659b3ffb08",
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-04T13:00:00.000Z",
-    "fetchedAt": "2026-12-05T06:41:35.418Z",
-    "snippet": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "52c572aa389b0b9c",
-    "title": "Flooding increases health risks in winter for Gazans living in tents",
-    "link": "https://www.scmp.com/news/world/middle-east/article/3376914/flooding-increases-health-risks-winter-gazans-living-tents",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-04T12:40:23.000Z",
-    "fetchedAt": "2026-12-04T13:11:47.102Z",
-    "snippet": "Heavy rains in Gaza this week have flooded crowded tent camps where some 1.4 million displaced Palestinians are living, submerging shelters and roads and soaking blankets and clothing. As families bailed water from their tents and struggled to stay warm, aid g",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/030fdd7d-7849-45e8-ae0c-a7ad2cab19c2_be6d7190.jpg?itok=f2SZQ8XX&v=1796388011"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "41bb4afa6629a7b0",
-    "title": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-04T12:10:12.000Z",
-    "fetchedAt": "2026-12-04T13:11:46.821Z",
-    "snippet": "A YouTuber has added AI agents to his 1994 Jeep Cherokee, originally using it to pass an emissions test; it now can control the entire vehicle.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/T9BoZcTAABrisDLhPY8da6-1920-80.jpg",
-      "https://cdn.mos.cms.futurecdn.net/XAFfNdqUkCQRkL5NoPXFSW-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "e4155ff6a6aec453",
-    "title": "Russia, UK and France trade barbs, summons over alleged call transcript",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376905/russia-uk-and-france-trade-barbs-summons-over-alleged-call-transcript",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-04T11:30:24.000Z",
-    "fetchedAt": "2026-12-04T13:11:47.102Z",
-    "snippet": "A diplomatic dispute with Russia over a call transcript escalated on Friday, with Britain’s ambassador in Moscow saying it was a “fake”, while France summoned a senior Russian diplomat in Paris to protest against Moscow’s complaints. Russia says it is convince",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/5573a822-bd65-4b9e-82ec-bb6a5f335f5e_b732efc6.jpg?itok=lorlONMv&v=1796383819"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "aac1c1134e542d1f",
-    "title": "Score a huge $660 discount on this 1440p gaming PC with an RTX 5060 Ti 16GB, now $1,639",
-    "link": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-huge-usd660-discount-on-this-1440p-gaming-pc-with-an-rtx-5060-ti-16gb-now-usd1-639-liquid-cooled-skytech-rig-features-an-eight-core-amd-cpu-16gb-ddr-and-a-1tb-ssd",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-04T10:31:16.000Z",
-    "fetchedAt": "2026-12-04T13:11:46.821Z",
-    "snippet": "You can pick up this Skytech gaming PC from Neweg with an RTX 5060 Ti 16GB, AMD Ryzen 7 9700X, 16GB DDR5, and a 1TB SS with a $660 discount, now $1,639.99.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/dz4WnYBJtA4FBZuvoY9rvX-1920-80.png",
-      "https://cdn.mos.cms.futurecdn.net/mtGQGy9oAMQnmFbLtUSVYj-1920-80.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "226a1b2572de2ec4",
-    "title": "Chinese satellite firm used 16 Nvidia A800 GPUs to train military-spotting AI before selling a satellite to Iran",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-04T10:30:00.000Z",
-    "fetchedAt": "2026-12-04T13:11:46.822Z",
-    "snippet": "Chinese satellite company trains AI on Nvidia GPUs, then sells satellite images to Iran's Revolutionary Guard.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/NDYmvnj6HbULJUmwLheCRG-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "7b744c1fdce598ae",
-    "title": "5 dead after fire at Russian nuclear arms research centre",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376893/5-dead-after-fire-russian-nuclear-research-centre",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-04T10:02:02.000Z",
-    "fetchedAt": "2026-12-04T13:11:47.103Z",
-    "snippet": "Five staff at a Russian nuclear weapons research centre were killed when a fire erupted during an unspecified serious incident, but radiation levels were normal and ‌there was no threat to the public, officials said on Friday. The incident occurred on Thursday",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/65b1c23f-ef40-44d2-aa41-16df0a813b01_c2be54c3.jpg?itok=FZPHq7u3&v=1796378520"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "2cd17707f6d20bce",
-    "title": "Here’s how AI is hijacking the drug industry from the inside",
-    "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-    "source": "MIT Technology Review",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-04T10:00:00.000Z",
-    "fetchedAt": "2026-12-04T13:11:46.624Z",
-    "snippet": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "957957bdaf7f86b7",
-    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-    "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-    "source": "MIT Technology Review",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-04T10:00:00.000Z",
-    "fetchedAt": "2026-12-04T13:11:46.624Z",
-    "snippet": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propul",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "35f60ce9605afa95",
-    "title": "Overclocker uses Claude to crack a three-year-old RTX 3050 bottleneck",
-    "link": "https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-04T10:00:00.000Z",
-    "fetchedAt": "2026-12-04T13:11:46.822Z",
-    "snippet": "Modder finally overclock his RTX 3050 after three years with Claude's help — automating testing and data collection proved invaluable in locating hidden power limit",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/zvzatDnWkmuZurZoRJVYaY-1920-80.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "ef84c3139c12bfca",
-    "title": "Poke-Aurora Leads Robocurve RoboDojo-RC Tier 1 Among Tested Robot Models",
-    "link": "https://pandaily.com/pokebot-poke-aurora-robocurve-robodojo-rc",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-12-04T06:50:55.000Z",
-    "fetchedAt": "2026-12-04T13:11:46.697Z",
-    "snippet": "PokeBot’s Poke-Aurora, a model released about a month ago, led tested robot models on Robocurve’s RoboDojo-RC Tier 1 board, a third-party real-robot evaluation.",
-    "images": [
-      "https://cms-image.pandaily.com/1/poke_aurora_0e8e814a3b.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "0a4a180b242b6047",
-    "title": "Tencent Publishes Hy4 HYM140 Results, Proof Traces and HyProver",
-    "link": "https://pandaily.com/tencent-hy4-hym140-traces-hyprover",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-12-04T06:50:42.000Z",
-    "fetchedAt": "2026-12-04T13:11:46.697Z",
-    "snippet": "Tencent Hunyuan published Hy4 results on the HYM140 set of 140 open math problems, released traces for 52 solved problems, and open-sourced HyProver.",
-    "images": [
-      "https://cms-image.pandaily.com/1/hy4_hym140_ffb111dccb.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "4d9d14cf03b73625",
-    "title": "Alibaba Opens a Qwen-Based Research Model System to Global Scientists",
-    "link": "https://pandaily.com/alibaba-qwen-research-model-system-opens-scientists",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-12-04T06:50:31.000Z",
-    "fetchedAt": "2026-12-04T13:11:46.697Z",
-    "snippet": "Alibaba said it is opening a Qwen-based scientific research model system to scientists worldwide, with researchers kept in the lead, according to Xinhua.",
-    "images": [
-      "https://cms-image.pandaily.com/1/research_llm_9583c09bff.png"
     ],
     "titleZh": "",
     "snippetZh": "",
