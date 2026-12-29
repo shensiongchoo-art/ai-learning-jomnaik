@@ -1,5 +1,81 @@
 [
   {
+    "id": "04f92304d4abf3d1",
+    "title": "Gaza war death toll hits 75,000, health ministry says",
+    "link": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-12-29T04:21:57.000Z",
+    "fetchedAt": "2026-12-29T06:23:43.067Z",
+    "snippet": "The Palestinian death toll from the war between Israel and Hamas has reached 75,000, Gaza’s health ministry said on Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire. Is",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/a47b7f69-897e-4580-bda2-10ad3a1ea325_8e0a60be.jpg?itok=JtQCFRAv&v=1798518116"
+    ]
+  },
+  {
+    "id": "9992c3e5839766aa",
+    "title": "Ant Digital Technologies Open-Sources DT-OCR-1.0, a 0.8B Document Parsing Model",
+    "link": "https://pandaily.com/ant-digital-technologies-dt-ocr-1-0-document-parsing-model",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-12-29T01:53:20.000Z",
+    "fetchedAt": "2026-12-29T06:23:42.620Z",
+    "snippet": "Ant Digital Technologies has open-sourced DT-OCR-1.0, a 0.8B document parsing model fine-tuned from Qwen3.5. It reports a 97.83 score on OmniDocBench v1.6.",
+    "images": [
+      "https://cms-image.pandaily.com/1/pick8_ant_dt_ocr_document_parsing_0f6a4dd627.jpg"
+    ]
+  },
+  {
+    "id": "84c205bc6c24712e",
+    "title": "Tencent Hunyuan Releases Hypa, Letting Coding Agents Control Robots Through Five Interfaces",
+    "link": "https://pandaily.com/tencent-hunyuan-hypa-physical-agent-hy4-hypa-robot-control",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-12-29T01:53:18.000Z",
+    "fetchedAt": "2026-12-29T06:23:42.620Z",
+    "snippet": "Tencent Hunyuan released Hypa, a framework that lets coding agents control robots. It says Hy4-Hypa raised dual-arm simulation success from 34.0% to 64.7%.",
+    "images": [
+      "https://cms-image.pandaily.com/1/pick5_tencent_hypa_robot_agent_d928645544.jpg"
+    ]
+  },
+  {
+    "id": "d36b83dd934edc80",
+    "title": "Baidu's Kunlunxin Explores Radiation-Resistant Chip Changes With Space Computing Firms",
+    "link": "https://pandaily.com/baidu-kunlunxin-space-computing-radiation-resistant-chip-joint-validation",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2026-12-29T01:53:17.000Z",
+    "fetchedAt": "2026-12-29T06:23:42.620Z",
+    "snippet": "Baidu AI Cloud says it is exploring radiation-resistant changes to Kunlunxin chips with space computing startups, with joint validation expected in the second half of 2027.",
+    "images": [
+      "https://cms-image.pandaily.com/1/pick4_kunlunxin_space_radiation_ef10f35582.jpg"
+    ]
+  },
+  {
+    "id": "905034c4b2a90e62",
+    "title": "Can Burnham’s bold 10-year plan to reset Britain succeed?",
+    "link": "https://www.scmp.com/opinion/world-opinion/article/3379504/can-burnhams-bold-10-year-plan-reset-britain-succeed",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-12-29T01:30:06.000Z",
+    "fetchedAt": "2026-12-29T06:23:43.067Z",
+    "snippet": "At a time when many people are making New Year’s resolutions, Britain’s Prime Minister Andy Burnham is making longer-term commitments and taking a leaf out of China’s book. Burnham announced his first 10-year plan before Christmas. He even mentioned it to Pres",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/8e2e7980-c7eb-47c9-a4ab-b3fd6e758e0e_4ac8de3d.jpg?itok=tldJTrur&v=1798431562"
+    ]
+  },
+  {
+    "id": "b7d6551f9b3310e4",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "source": "TechCrunch AI",
+    "category": "US & Global AI",
+    "publishedAt": "2026-12-28T22:30:28.000Z",
+    "fetchedAt": "2026-12-29T06:23:42.560Z",
+    "snippet": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "images": []
+  },
+  {
     "id": "def1e8b346e88762",
     "title": "Can a word-guessing game keep AI under control?",
     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
@@ -8,7 +84,12 @@
     "publishedAt": "2026-12-28T21:27:00.000Z",
     "fetchedAt": "2026-12-28T22:06:48.729Z",
     "snippet": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "09777b0d53c86551",
@@ -21,7 +102,12 @@
     "snippet": "The US is ⁠removing Chinese memory chipmaker CXMT from ⁠a Pentagon list of companies accused of aiding ⁠China’s military, handing one of Beijing’s leading chipmakers a victory just as Washington tries to tighten curbs on access to advanced technology. The US D",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/a4898d42-dde7-49dd-a492-3be57dbe2840_894a786a.jpg?itok=q52_3VPH&v=1798491867"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "b01aeca158c2d467",
@@ -32,7 +118,12 @@
     "publishedAt": "2026-12-28T20:33:01.000Z",
     "fetchedAt": "2026-12-28T22:06:48.730Z",
     "snippet": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "bb7e1ed2370abefc",
@@ -45,7 +136,12 @@
     "snippet": "The high seas aren't the first place you might expect to find a 3D printer, but the US Navy is highlighting how it's deploying the technology to cut down wait times for key parts from weeks to hours.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/6B9atSPUgJTnryVjt52B8S-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "32c8ef3d4dc349b8",
@@ -55,6 +151,24 @@
     "category": "China AI",
     "publishedAt": "2026-12-28T20:26:45.000Z",
     "fetchedAt": "2026-12-28T22:06:49.208Z",
+    "snippet": "Spain’s King Felipe VI began consultations on forming a new government on Monday, a month after the parliamentary election defeat of the Socialists under Prime Minister Pedro Sanchez. At his residence in the Zarzuela Palace in Madrid, the monarch first receive",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/c95571a0-a0ef-47fc-8945-0286e5de6de3_d0e559fa.jpg?itok=xV1XWP8b&v=1798489494"
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
+  },
+  {
+    "id": "eb9464d869f20988",
+    "title": "Spain’s king begins talks on forming new government after election defeat of Socialists",
+    "link": "https://www.scmp.com/news/world/europe/article/3379603/spains-king-felipe-begins-talks-forming-government-after-defeat-pedro-sanchez",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-12-28T20:26:45.000Z",
+    "fetchedAt": "2026-12-29T06:23:43.068Z",
     "snippet": "Spain’s King Felipe VI began consultations on forming a new government on Monday, a month after the parliamentary election defeat of the Socialists under Prime Minister Pedro Sanchez. At his residence in the Zarzuela Palace in Madrid, the monarch first receive",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/c95571a0-a0ef-47fc-8945-0286e5de6de3_d0e559fa.jpg?itok=xV1XWP8b&v=1798489494"
@@ -71,7 +185,12 @@
     "snippet": "An AI-powered traffic light control system caused a traffic jam at a busy intersection in a Montréal suburb during the holiday rush. Saint-Jérôme city officials attribute the failure to unexpected traffic volumes at a key intersection.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/dxiZodKmDm29RQNTsdizYL-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "d87e9e6f07a2c801",
@@ -81,10 +200,15 @@
     "category": "China AI",
     "publishedAt": "2026-12-28T19:53:49.000Z",
     "fetchedAt": "2026-12-28T22:06:49.208Z",
-    "snippet": "US Democratic lawmakers vowed on Monday to challenge President Donald Trump’s military action against Cuba, just six days before their party takes control of both chambers of Congress, setting the stage for a showdown over presidential war powers. The strikes ",
+    "snippet": "US Democratic lawmakers vowed on Monday to challenge President Donald Trump’s military action against Cuba, just six days before their party takes control of both chambers of Congress, setting the stage for a showdown over presidential war powers. The strikes",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/23288342-ab10-4df5-ac9e-9c6fa794ebc2_e31b2455.jpg?itok=8lXX5f2j&v=1798487623"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "2fb67a7268694d1c",
@@ -97,6 +221,24 @@
     "snippet": "Former Israeli premier Benjamin Netanyahu called on Monday for more protests against his successor Gadi Eisenkot, whose government has struggled to contain the violence that marred earlier rallies. Netanyahu, who lost office following October elections, has sp",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/2c9ae13c-ef8e-4cbb-8c94-ca42172f2ea8_20998745.jpg?itok=nWCzKQFF&v=1798486328"
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
+  },
+  {
+    "id": "fe078516b386ba16",
+    "title": "Netanyahu calls for more protests against Israel’s new government",
+    "link": "https://www.scmp.com/news/world/middle-east/article/3379601/israels-netanyahu-calls-more-anti-government-protests",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-12-28T19:37:10.000Z",
+    "fetchedAt": "2026-12-29T06:23:43.068Z",
+    "snippet": "Former Israeli premier Benjamin Netanyahu called on Monday for more protests against his successor Gadi Eisenkot, whose government has struggled to contain the violence that marred earlier rallies. Netanyahu, who lost office following October elections, has sp",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/62aa9709-a106-473a-a68b-a056d2024829_06505a1b.jpg?itok=n8tJL4po&v=1798520361"
     ]
   },
   {
@@ -110,7 +252,12 @@
     "snippet": "AI Overwatch Act, the Chip Security Act, and the MATCH Act set to become laws even without Trump's approval.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/GgLF8Tc9dBFc7GsHRzRKTH-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "10ec85d26642c350",
@@ -123,6 +270,24 @@
     "snippet": "A British couple on hunger strike in an Iranian prison after their arrest during a round-the-world motorcycle trip urged European governments, global bodies and the media to help secure their release. Craig and Lindsay Foreman made the plea in a letter release",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/83522edc-bd27-40f4-82a5-8b652c1e893b_b42e6886.jpg?itok=vZ6sOcxv&v=1798482783"
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
+  },
+  {
+    "id": "1487f89426370d0a",
+    "title": "Jailed British couple plead for international help from Iranian prison",
+    "link": "https://www.scmp.com/news/world/middle-east/article/3379600/british-couple-jailed-iran-appeal-international-help-secure-their-release",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2026-12-28T18:34:03.000Z",
+    "fetchedAt": "2026-12-29T06:23:43.068Z",
+    "snippet": "A British couple on hunger strike in an Iranian prison after their arrest during a round-the-world motorcycle trip urged European governments, global bodies and the media to help secure their release. Craig and Lindsay Foreman made the plea in a letter release",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/e791ddb0-0f28-4795-97b2-aaa397a6c76c_0a0a9b06.jpg?itok=5BtldUUI&v=1798520876"
     ]
   },
   {
@@ -136,7 +301,12 @@
     "snippet": "In Havana, residents heard explosions. In Miami, Cuban exiles took to the streets to dance. On opposite sides of the Florida Straits, Monday’s US military strike on Cuba unfolded against dramatically different backdrops. Residents of the Cuban capital reported",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/4ff1ed1f-7b6f-4d2c-bebb-0b4cc83ec846_af950bce.jpg?itok=s4dNaopM&v=1798482629"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "253900dea87ab83b",
@@ -146,10 +316,15 @@
     "category": "China AI",
     "publishedAt": "2026-12-28T18:11:05.000Z",
     "fetchedAt": "2026-12-28T22:06:49.208Z",
-    "snippet": "Somalis said on Monday they were deeply concerned by the Trump administration’s plans to cut off money transfers from the United States. US President Donald Trump announced on Sunday that he would seek to ban international remittances to Somalia in his latest ",
+    "snippet": "Somalis said on Monday they were deeply concerned by the Trump administration’s plans to cut off money transfers from the United States. US President Donald Trump announced on Sunday that he would seek to ban international remittances to Somalia in his latest",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/e695d878-d5ee-4bda-b806-644a4e3a8b78_5b5e76f9.jpg?itok=8UM70gQU&v=1798481401"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "8ab9b92efa3fea91",
@@ -162,7 +337,12 @@
     "snippet": "China's top legislators set to review a sweeping AI law draft that hopes to unify existing rules, create an oversight body, and set tiered safety standards for domestic and foreign AI. The law is expected to pass next year.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/ScWkdXEcbCzcmrjizukTn7-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "57869f3a52245776",
@@ -176,7 +356,12 @@
     "images": [
       "https://cdn.mos.cms.futurecdn.net/HouKAb8QnhuQBkZkvQ3NyS-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/Ff8qW7gTwUZFZmPvceeLFd-1920-80.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "77e2b3074759b5bb",
@@ -190,7 +375,12 @@
     "images": [
       "https://cdn.mos.cms.futurecdn.net/mCdXyTsm8Cz4dqh4Ay597L-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/p2QqhVFP7dTRWfeVBCYBYV-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "48a1a675bd182280",
@@ -200,10 +390,15 @@
     "category": "China AI",
     "publishedAt": "2026-12-28T17:14:18.000Z",
     "fetchedAt": "2026-12-28T22:06:49.208Z",
-    "snippet": "A shooting at a Sikh temple in Northern California left six people hospitalised on Sunday, authorities said on Monday. The shooting was reported at the Gurdwara Sri Guru Hargobind Sahib Ji in French Camp just after 5pm, the San Joaquin County Sheriff’s Office ",
+    "snippet": "A shooting at a Sikh temple in Northern California left six people hospitalised on Sunday, authorities said on Monday. The shooting was reported at the Gurdwara Sri Guru Hargobind Sahib Ji in French Camp just after 5pm, the San Joaquin County Sheriff’s Office",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/4f2970b5-32b3-4667-af5e-fede9afe28ed_6833a610.jpg?itok=4Nw-1oE7&v=1798477998"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "8adcff9943b3a782",
@@ -220,7 +415,12 @@
       "https://cdn.mos.cms.futurecdn.net/3sLKaWz5XvTJ3FotwbcWjV-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/2heoUiCApAagdyJtEiyfAh-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/vJYDGFzF8KiA4zqbERwEqB-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "4307742dab377a0c",
@@ -233,7 +433,12 @@
     "snippet": "In a now-deleted X post, Anthropic engineer Michael Graczyk said that Claude \"should be allowed to kill in some circumstances,\" with guardrails similar to those employed for police, the military, or governments. The post centers around Anthropic's revised \"Cla",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/csy35tunqGeHYUANVgFj9a-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "5a2e1d1e272f5ebb",
@@ -250,7 +455,12 @@
       "https://cdn.mos.cms.futurecdn.net/rKohWVwXRSaLT8aqhUQ5VC-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/vciZZbNxu8VjH8vE6cyhWC-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/B4AZ9xhYqb8P7p6JuS8aTC-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "44970e94f185154d",
@@ -263,7 +473,12 @@
     "snippet": "Ounce86 is an upcoming homebrew for the Switch 2, making PC games playable using Linux and Windows compatibility layers.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/7FPZ7Ej5NfEUrbJ6f3w59c-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "f7c0ed842a61841e",
@@ -277,7 +492,12 @@
     "images": [
       "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
       "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-500x500.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "fb0013455c817757",
@@ -288,7 +508,12 @@
     "publishedAt": "2026-12-28T10:00:00.000Z",
     "fetchedAt": "2026-12-28T22:06:48.741Z",
     "snippet": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "77a1bdd84e7b089a",
@@ -301,7 +526,12 @@
     "snippet": "Hymson says its non-contact electroluminescence tool can fully inspect a 4-inch Micro LED wafer in about 11 minutes and flag defective chips before mass transfer.",
     "images": [
       "https://cms-image.pandaily.com/1/pick10_hymson_micro_led_inspection_3605b4053d.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "819790bebe9e13a7",
@@ -314,7 +544,12 @@
     "snippet": "Baidu, Tencent, Alibaba and ByteDance are shutting or narrowing standalone AI agent platforms, shifting agent features into office software, cloud products and core apps.",
     "images": [
       "https://cms-image.pandaily.com/1/pick7_agent_platforms_consolidation_7d66dada3a.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "8642d45b9ae67991",
@@ -327,7 +562,12 @@
     "snippet": "CVERC says a trojan found on Windows AI development machines mines cryptocurrency with CPU and GPU power and seeks credentials from AI coding assistants and browsers.",
     "images": [
       "https://cms-image.pandaily.com/1/pick6_cverc_ai_dev_trojan_516fc3dc9f.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "bcc52d320ee87022",
@@ -340,7 +580,12 @@
     "snippet": "Dexmal has open-sourced DM1-Flash, a 5-billion-parameter robot foundation model. The company reports a 62.92% zero-shot success rate across 178 real-robot tasks.",
     "images": [
       "https://cms-image.pandaily.com/1/pick4_dexmal_dm1_flash_6b2c21bf5b.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "5f9fd60126003590",
@@ -5896,164 +6141,6 @@
     "snippet": "EngineAI released simulation post-training weights for its Awaken-HI humanoid model and the Awaken-Human-Sim dataset of 1,795 teleoperated episodes across 18 tasks.",
     "images": [
       "https://cms-image.pandaily.com/1/hero2_engineai_awaken_sim_e61e9dc0c1.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "d30329cc53fd8142",
-    "title": "Melania Trump demands apology from US lawmaker over Epstein comments",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3378732/melania-trump-demands-apology-us-lawmaker-over-epstein-comments",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-19T23:28:29.000Z",
-    "fetchedAt": "2026-12-20T04:07:05.302Z",
-    "snippet": "US first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they contained embarrassing information about her. “Your accusations",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/45b02571-1fc1-41ff-9224-e3c95f964496_6b4e6d22.jpg?itok=lnWc2s5v&v=1797722900"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "a4d44cc5a3ad4d87",
-    "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
-    "link": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-19T22:07:15.000Z",
-    "fetchedAt": "2026-12-20T04:07:05.302Z",
-    "snippet": "Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protests against Israel’s new government, encouraged by former prime minister Benjamin Netanyahu. Israeli police said protesters hurled stones, lit fireworks and started a fire",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/bb0fc430-09d8-4ba3-89f6-983774be15ac_90d5a45a.jpg?itok=SDRjbbdx&v=1797718027"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "4bc279bda045941b",
-    "title": "China’s mine-to-port supply chain in Peru opens direct channel for major minerals",
-    "link": "https://www.scmp.com/economy/global-economy/article/3378635/chinas-mine-port-supply-chain-peru-opens-direct-channel-major-minerals",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-19T22:00:09.000Z",
-    "fetchedAt": "2026-12-20T04:07:05.302Z",
-    "snippet": "When President Xi Jinping and his then-Peruvian counterpart Dina Boluarte gave an order in November 2024 to “open the port” via video link, cranes began moving cargo at Chancay terminal, while a Cosco shipping vessel sounded its horn and sailed out into the Pa",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/9da7e617-fb08-46f8-88f9-970266fc903c_88c34292.jpg?itok=hlMYxs5I&v=1797588484"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "3edd1580657e4bd0",
-    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-19T20:43:28.000Z",
-    "fetchedAt": "2026-12-20T04:07:04.818Z",
-    "snippet": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "a0f1bee7608123f3",
-    "title": "US believes Russia was behind Serbia explosives factory blast, report says",
-    "link": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-19T20:19:05.000Z",
-    "fetchedAt": "2026-12-20T04:07:05.302Z",
-    "snippet": "US intelligence believes that Russia’s military spy agency, known as the GRU, was responsible for last weekend’s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra fac",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/6c77f42b-93d3-4a05-86a6-abcce20d3234_b24f7853.jpg?itok=bCQE4jpn&v=1797711536"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "9902388510452295",
-    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-19T20:05:57.000Z",
-    "fetchedAt": "2026-12-20T04:07:04.819Z",
-    "snippet": "Anthropic said, \"We expect this approach to be unpopular.\"",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "7bd000612f00f938",
-    "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
-    "link": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-19T16:20:00.000Z",
-    "fetchedAt": "2026-12-19T16:41:36.604Z",
-    "snippet": "Unitcom introduced the Memory Re line of gaming PCs, which paired an AMD Ryzen 7 5700X CPU with a single refurbished 16GB DDR4-3200 memory module.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/gFRiUEY6TqpGUqf35kYEM3-1920-80.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "47a281e3fd67e4fd",
-    "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-19T15:50:00.000Z",
-    "fetchedAt": "2026-12-19T16:41:36.605Z",
-    "snippet": "Nvidia passes responsibility for unauthorized access to its hardware to cloud service providers.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/rMEtrL4LyKa5zyZtuiwKpP-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "df0a54dd667b7102",
-    "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-    "link": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-19T15:39:29.000Z",
-    "fetchedAt": "2026-12-19T16:41:36.951Z",
-    "snippet": "Romania’s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze. “There is absolutely no doubt: this is Russian aggression against commercial vessels,” Nicusor Dan to",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/0b1370cf-8bfe-4be1-a714-87ae59440965_7008cada.jpg?itok=3_4TQAoj&v=1797694760"
     ],
     "titleZh": "",
     "snippetZh": "",
