@@ -1,5 +1,202 @@
 [
   {
+    "id": "02426d7f02c78619",
+    "title": "US restricts China’s access to AI chips following Nvidia scandal",
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3380138/us-restricts-chinas-access-ai-chips-following-nvidia-scandal",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2027-01-02T17:49:52.000Z",
+    "fetchedAt": "2027-01-02T17:59:18.401Z",
+    "snippet": "US President Donald Trump allowed legislation tightening curbs on Chinese access to advanced US chip technology to become law on Saturday without his signature, risking renewed trade tensions between the world’s two biggest economies. Trump neither signed nor ",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/03/5ab87b15-fa1f-40e5-9239-d0ade364d10f_86bdd130.jpg?itok=h5pBgw6J&v=1798912186"
+    ]
+  },
+  {
+    "id": "90140c049356522a",
+    "title": "Nvidia’s RTX 5090 leads 2026’s 16-pin meltdown tally with 144 of nearly 300 reported cases — most listed no warning signs before things got heated",
+    "link": "https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-5090-leads-2026s-16-pin-meltdown-tally-with-144-of-nearly-300-reported-cases-most-listed-no-warning-signs-before-things-got-heated",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2027-01-02T17:48:36.000Z",
+    "fetchedAt": "2027-01-02T17:59:18.146Z",
+    "snippet": "Hardware enthusiast Uniko’s Hardware logged about 290 melted 16-pin power connector cases in 2026, and the GeForce RTX 5090 accounts for nearly half.",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/vThuJfsNsr5t8GEgpuw6bg-1920-80.jpg"
+    ]
+  },
+  {
+    "id": "dda0857144449c0b",
+    "title": "AMD isn't done with the AM4 socket yet — chipmaker plans to extend support in 2027 and expand low-end lineup as DDR5 prices bite",
+    "link": "https://www.tomshardware.com/pc-components/cpus/amd-isnt-done-with-the-am4-socket-yet-chipmaker-plans-to-extend-support-in-2027-and-expand-low-end-lineup-as-ddr5-prices-bite",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2027-01-02T16:30:00.000Z",
+    "fetchedAt": "2027-01-02T17:59:18.147Z",
+    "snippet": "AMD Japan says it plans to extend Socket AM4 support in 2027, as cheaper DDR4 memory and rising PC costs could keep the aging Ryzen platform relevant.",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/o4rVSCd8V9a57QVTtJS57n-1920-80.jpg",
+      "https://cdn.mos.cms.futurecdn.net/Bt3JtgRqruRLohvfzjnibW-1920-80.png",
+      "https://cdn.mos.cms.futurecdn.net/NEtVwmnEYYbsRdAy4b6GBh-1920-80.jpg"
+    ]
+  },
+  {
+    "id": "d8b3a4d8b82c0bb4",
+    "title": "Southeast Asian data centers being sold at up to 50% discount due to uncertainty of AI chip supply — analyst claims unusually large sell-off of Nvidia GPUs, including B300-class chips",
+    "link": "https://www.tomshardware.com/tech-industry/data-centers/southeast-asian-data-centers-being-sold-at-up-to-50-percent-discount-due-to-uncertainty-of-ai-chip-supply-analyst-claims-unusually-large-sell-off-of-nvidia-gpus-including-b300-class-chips",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2027-01-02T16:00:00.000Z",
+    "fetchedAt": "2027-01-02T17:59:18.147Z",
+    "snippet": "Data centers are reportedly being sold at a discount as they cannot get AI chips due to US export controls.",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/nR6XNy83WyVB8ZUUFHSFpU-1920-80.png"
+    ]
+  },
+  {
+    "id": "f0e564ae68a50e62",
+    "title": "RTX 3060 retakes the crown in end-of-year Steam gaming PC hardware survey — 16GB RAM configs remain king as Linux ends 2026 with 4.4% share of all users",
+    "link": "https://www.tomshardware.com/pc-components/gpus/rtx-3060-retakes-the-crown-in-end-of-year-steam-gaming-pc-hardware-survey-16gb-ram-configs-remain-king-as-linux-ends-2026-with-4-4-percent-share-of-all-users",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2027-01-02T15:30:00.000Z",
+    "fetchedAt": "2027-01-02T17:59:18.147Z",
+    "snippet": "Steam's December 2026 hardware survey reverses mid-year trends that favored high-end GPUs and RAM configs. The six-year-old RTX 3060 remains the most popular GPU among Steam gamers, while 16GB RAM configs continue to outnumber 32GB builds. Linux hit an all-tim",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/PMYKTpAHf85wzqJeRCoAPS-1920-80.jpg"
+    ]
+  },
+  {
+    "id": "decd69f2445e56a0",
+    "title": "EU’s Kallas calls emergency foreign ministers’ meeting over Middle East escalation",
+    "link": "https://www.scmp.com/news/world/europe/article/3380135/eus-kallas-calls-emergency-foreign-ministers-meeting-over-middle-east-escalation",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2027-01-02T15:19:54.000Z",
+    "fetchedAt": "2027-01-02T17:59:18.401Z",
+    "snippet": "European Union foreign policy chief Kaja Kallas said on Saturday she would convene ‌an extraordinary meeting of the bloc’s foreign ministers by videoconference on Sunday to coordinate the EU’s response to the situation in Iran. “The renewed escalation between ",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/7322bfa0-a627-4322-9232-c7befafafdbb_2622f64c.jpg?itok=JGpQPWf6&v=1798903188"
+    ]
+  },
+  {
+    "id": "a7db3fefcb2e6b0a",
+    "title": "Groq says its $20 billion Nvidia deal wasn’t a sale, asks court to toss former engineers’ lawsuit — case could help decide whether ‘acquihires’ need shareholder approval",
+    "link": "https://www.tomshardware.com/tech-industry/semiconductors/groq-says-its-usd20-billion-nvidia-deal-wasnt-a-sale-asks-court-to-toss-former-engineers-lawsuit-case-could-help-decide-whether-acquihires-need-shareholder-approval",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2027-01-02T15:00:00.000Z",
+    "fetchedAt": "2027-01-02T17:59:18.147Z",
+    "snippet": "Groq moves to dismiss two former engineers’ lawsuit over its $20 billion Nvidia licensing deal, arguing it wasn’t a sale.",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/byghADp8DpM7C7Dh5B7rTS-1920-80.png"
+    ]
+  },
+  {
+    "id": "7abe5d75bb1ef715",
+    "title": "China's draft AI law expands Beijing's oversight of 'critical' frontier models — planned legislation authorizes system restriction, interruption, and suspension during AI-related security incidents",
+    "link": "https://www.tomshardware.com/tech-industry/policy/chinas-draft-ai-law-expands-beijings-oversight-of-critical-frontier-models-planned-legislation-authorizes-system-restriction-interruption-and-suspension-during-ai-related-security-incidents",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2027-01-02T14:40:00.000Z",
+    "fetchedAt": "2027-01-02T17:59:18.147Z",
+    "snippet": "China's draft AI rules could label many frontier AI models as critical AI and subject them to regulatory oversight from Beijing.",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/3SsnPpgLLGT7sC7AGN7JfD-1920-80.jpg"
+    ]
+  },
+  {
+    "id": "ac18b06849b28b41",
+    "title": "Classic GTA trilogy runs on a 3D printer’s built-in screen with no PC streaming involved",
+    "link": "https://www.tomshardware.com/3d-printing/classic-gta-trilogy-runs-on-a-3d-printers-built-in-screen-with-no-pc-streaming-involved-vice-city-hits-44-75-fps-on-the-snapmaker-u1s-arm-gpu",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2027-01-02T14:00:00.000Z",
+    "fetchedAt": "2027-01-02T17:59:18.147Z",
+    "snippet": "Modders ran Grand Theft Auto III, Vice City, and San Andreas on a Snapmaker U1 3D printer using its Arm Mali-G52 GPU and FluidU1 firmware.",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/Z4zUwXiE6sHtpvfDi3nPEA-1920-80.jpg"
+    ]
+  },
+  {
+    "id": "c17f3cdd0c0ee6c0",
+    "title": "LimeWire offshoot builds a BitTorrent client for AI agents",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/limewire-offshoot-builds-a-bittorrent-client-for-ai-agents-defaults-to-searching-10-torrent-sites-including-the-pirate-bay-and-yts-leaving-copyright-checks-to-users",
+    "source": "Tom's Hardware",
+    "category": "AI Hardware",
+    "publishedAt": "2027-01-02T13:30:00.000Z",
+    "fetchedAt": "2027-01-02T17:59:18.147Z",
+    "snippet": "FrostWire’s BitTorrent client for AI agents searches The Pirate Bay and YTS by default and leaves rights checks to the user.",
+    "images": [
+      "https://cdn.mos.cms.futurecdn.net/iB7qJKFGUcKqYXBmr5iRuc-1920-80.jpg"
+    ]
+  },
+  {
+    "id": "6486368d4128e1a7",
+    "title": "China Unicom Connects Yuanjing Computing to Tencent WorkBuddy Without Separate API Setup",
+    "link": "https://pandaily.com/china-unicom-yuanjing-computing-tencent-workbuddy-model-access",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2027-01-02T12:07:14.000Z",
+    "fetchedAt": "2027-01-02T17:59:18.025Z",
+    "snippet": "China Unicom's Yuanjing computing service is now in Tencent WorkBuddy, letting users call models such as DeepSeek-V4-Flash without setting up a third-party API.",
+    "images": [
+      "https://cms-image.pandaily.com/1/pick3_china_unicom_yuanjing_workbuddy_ef18212230.png"
+    ]
+  },
+  {
+    "id": "f68bde467db6e738",
+    "title": "Loongson Publicly Shows 3B6600 Desktop CPU, Citing 15th-Gen Core-Level Performance",
+    "link": "https://pandaily.com/loongson-3b6600-desktop-cpu-first-public-showing",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2027-01-02T12:06:40.000Z",
+    "fetchedAt": "2027-01-02T17:59:18.025Z",
+    "snippet": "Loongson publicly showed its 3B6600 desktop CPU for the first time, with chairman Hu Weiwu citing at least 15th-gen Core-level performance on a teens-of-nanometers process.",
+    "images": [
+      "https://cms-image.pandaily.com/1/pick1_loongson_3b6600_desktop_cpu_34b2d61ca5.png"
+    ]
+  },
+  {
+    "id": "6fa1354bd38e3bdf",
+    "title": "33 dead in Colombia as military air strike hits traffickers, rebels bomb base",
+    "link": "https://www.scmp.com/news/world/americas/article/3380115/33-dead-colombia-military-air-strike-hits-traffickers-rebels-bomb-base",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2027-01-02T06:45:36.000Z",
+    "fetchedAt": "2027-01-02T17:59:18.402Z",
+    "snippet": "A military air strike on a drug trafficking group in northern Colombia on Friday killed at least 31 people, President Abelardo de la Espriella said, while an attack blamed on ELN guerrillas left two civilians dead. The operation against the trafficking group, ",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/75218165-c6bd-4549-af6b-0bdd4771cc5f_85c500ff.jpg?itok=xOr9mCSS&v=1798872328"
+    ]
+  },
+  {
+    "id": "b192779f79a17d67",
+    "title": "Gaza deaths under Israel’s new government pass 100 after deadly strikes",
+    "link": "https://www.scmp.com/news/world/middle-east/article/3380114/gaza-deaths-under-israels-new-government-pass-100-after-deadly-strikes",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2027-01-02T06:33:19.000Z",
+    "fetchedAt": "2027-01-02T17:59:18.402Z",
+    "snippet": "Israeli strikes killed at least 18 people across Gaza on Friday, including seven members of the same family, health officials said. It was a stark beginning to the new year for Palestinians in the enclave and one of the deadliest days since Israel’s new govern",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/252cf7f4-c048-4c6f-8deb-635d27570e13_c09912b6.jpg?itok=JxIrFz7e&v=1798871593"
+    ]
+  },
+  {
+    "id": "c67dd8cf1f52004d",
+    "title": "Ukraine-Russia New Year truce ends amid fears of renewed missile strikes",
+    "link": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2027-01-02T05:53:52.000Z",
+    "fetchedAt": "2027-01-02T17:59:18.402Z",
+    "snippet": "Russia and Ukraine traded accusations of ceasefire violations after a New Year truce came to an end, with Kyiv saying on Saturday that Russian strikes killed 16 people, including a child. Moscow also said its enemy committed thousands of violations during the ",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/996a8b15-531c-41c7-9e2f-68e40d584d94_3904ec23.jpg?itok=0yjIjFqg&v=1798869228"
+    ]
+  },
+  {
     "id": "3e66ac09eb93459e",
     "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
     "link": "https://arxiv.org/abs/2612.49216",
@@ -23,7 +220,7 @@
     "category": "Other AI Tech",
     "publishedAt": "2027-01-02T05:00:00.000Z",
     "fetchedAt": "2027-01-02T05:20:31.789Z",
-    "snippet": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR ",
+    "snippet": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR",
     "images": [],
     "titleZh": "",
     "snippetZh": "",
@@ -170,7 +367,12 @@
     "snippet": "Cuba’s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted the devices were purely defensive. The head of the Granma Military Industrial Enterprise complex, who sh",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/63e4fcb2-d0cd-4751-bdac-88bc479afa08_cc07b6fd.jpg?itok=49p3PV5H&v=1798862123"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "7b86f852b4d8e87b",
@@ -183,7 +385,12 @@
     "snippet": "Ant Group's Inclusion AI, AntAfu and Venus Team open-sourced LLaDA3.0-Live, a 7.9B full-duplex speech model for Chinese, English and nine dialects that can delegate tasks.",
     "images": [
       "https://cms-image.pandaily.com/1/pick5_ant_llada_live_full_duplex_21ded4bf8d.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "ba3023bbf4c3510b",
@@ -196,7 +403,12 @@
     "snippet": "METASTONE open-sourced Meta-Infer under Apache 2.0, a long-context inference engine for PCIe GPU clusters that it says delivers 1.66x to 2.79x the throughput of SGLang v1.0.1.",
     "images": [
       "https://cms-image.pandaily.com/1/pick4_metastone_meta_infer_pcie_14051340fa.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "481d80fee979416f",
@@ -209,7 +421,12 @@
     "snippet": "Huawei Cloud introduced RSI for Infra, a multi-agent system for tuning Ascend operators, and says it cut DeepSeek-V4.1-Flash single-step decode latency by 49.4%.",
     "images": [
       "https://cms-image.pandaily.com/1/pick3_huawei_cloud_rsi_operator_tuning_bc73ba3897.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "f66399e91b4c3e18",
@@ -222,7 +439,12 @@
     "snippet": "DeepSeek Harness v0.4.1-alpha.2, a pre-release, adds text and image-based image search with thumbnails, session deletion that cleans up subagents, and sidebar UTF-8 file editing.",
     "images": [
       "https://cms-image.pandaily.com/1/pick2_deepseek_harness_image_search_fba379e162.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "1616959093ca54c9",
@@ -235,7 +457,12 @@
     "snippet": "Huawei's Ascend organization released DeepEP v1.1.0, adding W4A8 and W4A4 low-latency MoE inference for Atlas 950 SuperPoD, on-demand compilation and faster buffer recovery.",
     "images": [
       "https://cms-image.pandaily.com/1/pick1_ascend_deepep_moe_communication_877466dbb2.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "96fecb02d7e792e4",
@@ -248,6 +475,24 @@
     "snippet": "Why does Britain still publish its six-monthly assessments of political developments in Hong Kong, and why do its anti-China politicians and pundits continue to champion disgraced newsman Jimmy Lai Chee-ying? The country that claimed to have pioneered the free",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/f50e1e4c-7509-4ea7-b398-860a7a72bb2e_9d27b71e.jpg?itok=foLSwvx5&v=1798449127"
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
+  },
+  {
+    "id": "84d30f1447c1f284",
+    "title": "China condemns US-Israel strikes on Iran as Middle East air and oil traffic stall",
+    "link": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2027-01-01T23:20:58.000Z",
+    "fetchedAt": "2027-01-02T17:59:18.402Z",
+    "snippet": "The United States and Israel launched a new round of strikes on Iran on Saturday, targeting the Fordow nuclear facility, the country’s supreme leader and other top officials as explosions rocked Tehran and other cities. US President Donald Trump shared a map o",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/000476b3-3a92-4490-b4a7-d91dee7963d7_8439861f.jpg?itok=91A3rOTR&v=1798866331"
     ]
   },
   {
@@ -261,7 +506,12 @@
     "snippet": "The HarmonyOS version of WeChat passed 100 million installs on January 1, which IT Home reported as the first such milestone for a non-Huawei official app on HarmonyOS.",
     "images": [
       "https://cms-image.pandaily.com/1/pick8_wechat_harmonyos_installs_39d5e26e7d.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "a2be60758b5664c2",
@@ -274,7 +524,12 @@
     "snippet": "MetaX CTO Yang Jian said at the MACA Open Source Annual Conference 2026 that the GPU maker has made open source a strategic choice, citing 70+ GitHub projects in 2026.",
     "images": [
       "https://cms-image.pandaily.com/1/pick3_metax_open_source_gpu_f121cd0a73.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "b9361f7e8c2f2234",
@@ -287,7 +542,12 @@
     "snippet": "Alibaba's Accio team and collaborators open-sourced SkyCUA, a dual-speed computer-use agent whose authors report up to 4x faster model time on desktop and web tasks.",
     "images": [
       "https://cms-image.pandaily.com/1/pick2_skycua_computer_use_agent_515625a428.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "58225d1877325794",
@@ -5851,287 +6111,6 @@
     "snippet": "TensorWorld released TensorAxiom, a physics foundation model it says reaches industrial-grade accuracy on 30 simulation tasks across 12 domains, about 1,000 times faster than conventional solvers.",
     "images": [
       "https://cms-image.pandaily.com/1/hero3_tensoraxiom_physics_simulation_9557befa0b.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "0aa12a3fa5b26b80",
-    "title": "Ant Group's inclusionAI Open-Sources Agent-Venus Multimodal MoE Agent Models in 125B and 35B Sizes",
-    "link": "https://pandaily.com/ant-group-inclusionai-agent-venus-multimodal-moe-agent-models-open-source",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-12-24T02:30:03.000Z",
-    "fetchedAt": "2026-12-24T05:21:57.892Z",
-    "snippet": "Ant Group's inclusionAI open-sourced Agent-Venus-125BA6B and 35BA3B, multimodal MoE agent models for tool use, browsers and computer use, with weights on Hugging Face.",
-    "images": [
-      "https://cms-image.pandaily.com/1/hero2_agent_venus_multimodal_agent_d1d7058316.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "ad7fef260d468fb6",
-    "title": "AutoKernel Open-Sources DeepSeek-V4.1-Flash Inference Solution for Huawei Ascend 950DT",
-    "link": "https://pandaily.com/autokernel-deepseek-v4-1-flash-inference-huawei-ascend-950dt-open-source",
-    "source": "Pandaily",
-    "category": "China AI",
-    "publishedAt": "2026-12-24T02:30:02.000Z",
-    "fetchedAt": "2026-12-24T05:21:57.892Z",
-    "snippet": "AutoKernel open-sourced a DeepSeek-V4.1-Flash inference setup for Huawei Ascend 950DT, reporting 3.36 times DeepInfer's online goodput and 26.2% higher peak output per chip.",
-    "images": [
-      "https://cms-image.pandaily.com/1/hero1_autokernel_ascend_inference_96b8eecda2.png"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "8329946046a40934",
-    "title": "Man in France allegedly throws twin babies from third-floor window",
-    "link": "https://www.scmp.com/news/world/europe/article/3379184/man-france-allegedly-throws-twin-babies-third-floor-window",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-24T01:54:31.000Z",
-    "fetchedAt": "2026-12-24T05:21:58.232Z",
-    "snippet": "A man allegedly threw his former partner’s three-month-old twin girls out of the third-floor window of a flat in a Paris suburb on Wednesday, prosecutors and sources said, leaving the infants fighting for their lives. The incident took place in midafternoon in",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/5831c9a2-9c35-4b5c-bb10-043220dc5cb9_e3c2629e.jpg?itok=fpkA_rMs&v=1798077262"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "71febb8d4ce739c3",
-    "title": "SpaceX acknowledges slowing Starlink in Ukraine over unauthorised drone use",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-23T23:35:30.000Z",
-    "fetchedAt": "2026-12-24T05:21:58.232Z",
-    "snippet": "Elon Musk’s SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine’s use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. The company said it took action after learning",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/96504af1-700f-4666-b6fb-6bf64ba20d3c_a8b5722b.jpg?itok=VUCoGN4m&v=1798083913"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "dd7591012febaf60",
-    "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government’",
-    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-23T22:19:38.000Z",
-    "fetchedAt": "2026-12-24T05:21:57.873Z",
-    "snippet": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "e08d7429f210c748",
-    "title": "Keychron's G6 HE Ultralight wireless gaming mouse is now available for pre-order — just 49 grams with 8K polling and 40K DPI",
-    "link": "https://www.tomshardware.com/peripherals/gaming-mice/keychrons-g6-he-ultralight-wireless-gaming-mouse-is-now-available-for-pre-order-just-49-grams-with-8k-polling-and-40k-dpi",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-23T21:36:57.000Z",
-    "fetchedAt": "2026-12-24T05:21:57.953Z",
-    "snippet": "Place your pre-order for Keychron's latest gaming mouse. The G6 HE Ultralight mixes hall-effect switches with a 49-gram mouse.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/ezxsxJmUpNYAeZVzFMTAD8-1920-80.jpg",
-      "https://cdn.mos.cms.futurecdn.net/SYVgZ8kPrwT3RtcGqaNmoT-1920-80.webp"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "283b176114896bfb",
-    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-23T18:51:10.000Z",
-    "fetchedAt": "2026-12-24T05:21:57.874Z",
-    "snippet": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "d179c0896acda1ec",
-    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-    "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-    "source": "Ars Technica AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-23T18:30:32.000Z",
-    "fetchedAt": "2026-12-23T18:47:43.910Z",
-    "snippet": "Without good prompts, AI writes too many words too quickly.",
-    "images": [
-      "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
-      "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-500x500-1798048689.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "8339d4f9674a0f77",
-    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-23T18:12:10.000Z",
-    "fetchedAt": "2026-12-24T05:21:57.874Z",
-    "snippet": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "691e1512df1a7c3a",
-    "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-    "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-    "source": "Ars Technica AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-23T17:22:03.000Z",
-    "fetchedAt": "2026-12-23T18:47:43.910Z",
-    "snippet": "Feared China crackdown on rare earths could slow chip production globally.",
-    "images": [
-      "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
-      "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-500x500-1798041046.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "b46790a6cde183e4",
-    "title": "The problem with crop-based jet fuel",
-    "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-    "source": "MIT Technology Review",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-23T17:00:00.000Z",
-    "fetchedAt": "2026-12-23T18:47:43.722Z",
-    "snippet": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. Bu",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "2384ca83ade48b13",
-    "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
-    "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-23T17:00:00.000Z",
-    "fetchedAt": "2026-12-23T18:47:43.894Z",
-    "snippet": "A bug in the Nvidia App’s overlay reportedly makes it re-index a user’s whole capture gallery after a single screenshot.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/wK5ZZwfQH5PtqWbXXVDRVG-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "93ac600a649d6e1c",
-    "title": "Brazil police say they foiled attack plot before Lula’s swearing-in",
-    "link": "https://www.scmp.com/news/world/americas/article/3379175/brazil-police-say-they-foiled-attack-plot-lulas-swearing",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-23T16:53:15.000Z",
-    "fetchedAt": "2026-12-23T18:47:44.165Z",
-    "snippet": "Brazilian police on Wednesday launched an operation across several states to dismantle a network they said was planning attacks ahead of the inauguration of leftist President Luiz Inacio Lula da Silva on January 5. Communications between alleged members “indic",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/864e3e1a-2ce3-469c-8929-78b5123843eb_dd5940ee.jpg?itok=x1CWl72a&v=1798044787"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "5f6e7cbf19a29ade",
-    "title": "Brazil police say they foiled attack plot ahead of Lula’s inauguration",
-    "link": "https://www.scmp.com/news/world/americas/article/3379175/brazil-police-say-they-foiled-attack-plot-lulas-swearing",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-23T16:53:15.000Z",
-    "fetchedAt": "2026-12-24T18:26:37.852Z",
-    "snippet": "Brazilian police on Wednesday carried out raids in several states targeting a cell they said was planning attacks in the capital, two weeks before the inauguration of leftist President Luiz Inacio Lula da Silva. The alleged plot comes nearly four years after s",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/864e3e1a-2ce3-469c-8929-78b5123843eb_dd5940ee.jpg?itok=x1CWl72a&v=1798044787"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "8d51b748fff8bce8",
-    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "source": "TechCrunch AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-23T16:43:29.000Z",
-    "fetchedAt": "2026-12-23T18:47:43.715Z",
-    "snippet": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "ae3f21505b660134",
-    "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
-    "link": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-23T16:40:00.000Z",
-    "fetchedAt": "2026-12-23T18:47:43.894Z",
-    "snippet": "An investigation of publicly available documents reveals that Chinese companies ordered millions of dollars' worth of Nvidia AI chips from 2023 to 2026.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/Uv5wjssM7zH4Bq9VGAsRV3-1920-80.jpg"
     ],
     "titleZh": "",
     "snippetZh": "",
