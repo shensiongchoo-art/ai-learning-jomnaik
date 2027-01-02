@@ -1,5 +1,295 @@
 [
   {
+    "id": "3e66ac09eb93459e",
+    "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+    "link": "https://arxiv.org/abs/2612.49216",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2027-01-02T05:00:00.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.789Z",
+    "snippet": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and da",
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
+  },
+  {
+    "id": "889ef145f33f9526",
+    "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+    "link": "https://arxiv.org/abs/2612.49247",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2027-01-02T05:00:00.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.789Z",
+    "snippet": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR ",
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
+  },
+  {
+    "id": "f484b9d0a744db80",
+    "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+    "link": "https://arxiv.org/abs/2612.49257",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2027-01-02T05:00:00.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.789Z",
+    "snippet": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exa",
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
+  },
+  {
+    "id": "73548834a302c0f4",
+    "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+    "link": "https://arxiv.org/abs/2612.49295",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2027-01-02T05:00:00.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.789Z",
+    "snippet": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We iden",
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
+  },
+  {
+    "id": "3eb7a866a9b0dd58",
+    "title": "On the reliability of introspective self-reports in language models",
+    "link": "https://arxiv.org/abs/2612.49305",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2027-01-02T05:00:00.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.789Z",
+    "snippet": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of the",
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
+  },
+  {
+    "id": "513d7c0ce4c4cdc5",
+    "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+    "link": "https://arxiv.org/abs/2612.49306",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2027-01-02T05:00:00.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.789Z",
+    "snippet": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: t",
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
+  },
+  {
+    "id": "6e52b08c28e49115",
+    "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+    "link": "https://arxiv.org/abs/2612.49312",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2027-01-02T05:00:00.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.789Z",
+    "snippet": "arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conju",
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
+  },
+  {
+    "id": "dcf010ab7a70b962",
+    "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+    "link": "https://arxiv.org/abs/2612.49335",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2027-01-02T05:00:00.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.789Z",
+    "snippet": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a",
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
+  },
+  {
+    "id": "7319c158312060c1",
+    "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+    "link": "https://arxiv.org/abs/2612.49351",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2027-01-02T05:00:00.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.789Z",
+    "snippet": "arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of ele",
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
+  },
+  {
+    "id": "db03693be5a56c44",
+    "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+    "link": "https://arxiv.org/abs/2612.49353",
+    "source": "arXiv AI",
+    "category": "Other AI Tech",
+    "publishedAt": "2027-01-02T05:00:00.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.789Z",
+    "snippet": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. I",
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
+  },
+  {
+    "id": "a76bc5709c41293b",
+    "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+    "link": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2027-01-02T03:55:26.000Z",
+    "fetchedAt": "2027-01-02T05:20:32.067Z",
+    "snippet": "Cuba’s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted the devices were purely defensive. The head of the Granma Military Industrial Enterprise complex, who sh",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/63e4fcb2-d0cd-4751-bdac-88bc479afa08_cc07b6fd.jpg?itok=49p3PV5H&v=1798862123"
+    ]
+  },
+  {
+    "id": "7b86f852b4d8e87b",
+    "title": "Ant Group Open-Sources LLaDA3.0-Live, a Full-Duplex Speech Model That Delegates Tasks",
+    "link": "https://pandaily.com/ant-group-llada3-live-full-duplex-speech-model-open-source",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2027-01-02T01:55:38.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.691Z",
+    "snippet": "Ant Group's Inclusion AI, AntAfu and Venus Team open-sourced LLaDA3.0-Live, a 7.9B full-duplex speech model for Chinese, English and nine dialects that can delegate tasks.",
+    "images": [
+      "https://cms-image.pandaily.com/1/pick5_ant_llada_live_full_duplex_21ded4bf8d.png"
+    ]
+  },
+  {
+    "id": "ba3023bbf4c3510b",
+    "title": "METASTONE Open-Sources Meta-Infer, a Long-Context Inference Engine for PCIe GPU Clusters",
+    "link": "https://pandaily.com/metastone-open-sources-meta-infer-long-context-pcie-gpu-inference",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2027-01-02T01:55:15.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.692Z",
+    "snippet": "METASTONE open-sourced Meta-Infer under Apache 2.0, a long-context inference engine for PCIe GPU clusters that it says delivers 1.66x to 2.79x the throughput of SGLang v1.0.1.",
+    "images": [
+      "https://cms-image.pandaily.com/1/pick4_metastone_meta_infer_pcie_14051340fa.png"
+    ]
+  },
+  {
+    "id": "481d80fee979416f",
+    "title": "Huawei Cloud Unveils RSI for Infra, Using AI Agents to Tune Ascend Operators",
+    "link": "https://pandaily.com/huawei-cloud-rsi-for-infra-ascend-multi-agent-operator-tuning",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2027-01-02T01:55:14.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.692Z",
+    "snippet": "Huawei Cloud introduced RSI for Infra, a multi-agent system for tuning Ascend operators, and says it cut DeepSeek-V4.1-Flash single-step decode latency by 49.4%.",
+    "images": [
+      "https://cms-image.pandaily.com/1/pick3_huawei_cloud_rsi_operator_tuning_bc73ba3897.png"
+    ]
+  },
+  {
+    "id": "f66399e91b4c3e18",
+    "title": "DeepSeek Harness v0.4.1-alpha.2 Adds Image Search, Session Deletion and Sidebar File Editing",
+    "link": "https://pandaily.com/deepseek-harness-v0-4-1-alpha-2-image-search-session-deletion",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2027-01-02T01:55:14.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.692Z",
+    "snippet": "DeepSeek Harness v0.4.1-alpha.2, a pre-release, adds text and image-based image search with thumbnails, session deletion that cleans up subagents, and sidebar UTF-8 file editing.",
+    "images": [
+      "https://cms-image.pandaily.com/1/pick2_deepseek_harness_image_search_fba379e162.png"
+    ]
+  },
+  {
+    "id": "1616959093ca54c9",
+    "title": "Huawei Ascend Releases DeepEP v1.1.0 With W4A8 and W4A4 Low-Latency MoE Inference",
+    "link": "https://pandaily.com/huawei-ascend-deepep-v1-1-0-atlas-950-superpod-w4a8-w4a4-low-latency-moe",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2027-01-02T01:55:13.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.692Z",
+    "snippet": "Huawei's Ascend organization released DeepEP v1.1.0, adding W4A8 and W4A4 low-latency MoE inference for Atlas 950 SuperPoD, on-demand compilation and faster buffer recovery.",
+    "images": [
+      "https://cms-image.pandaily.com/1/pick1_ascend_deepep_moe_communication_877466dbb2.png"
+    ]
+  },
+  {
+    "id": "96fecb02d7e792e4",
+    "title": "Why Britain is in no position to lecture Hong Kong",
+    "link": "https://www.scmp.com/opinion/world-opinion/article/3379557/why-britain-no-position-lecture-hong-kong",
+    "source": "SCMP Tech",
+    "category": "China AI",
+    "publishedAt": "2027-01-02T01:30:06.000Z",
+    "fetchedAt": "2027-01-02T05:20:32.067Z",
+    "snippet": "Why does Britain still publish its six-monthly assessments of political developments in Hong Kong, and why do its anti-China politicians and pundits continue to champion disgraced newsman Jimmy Lai Chee-ying? The country that claimed to have pioneered the free",
+    "images": [
+      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/f50e1e4c-7509-4ea7-b398-860a7a72bb2e_9d27b71e.jpg?itok=foLSwvx5&v=1798449127"
+    ]
+  },
+  {
+    "id": "26b064c474ba84ed",
+    "title": "WeChat HarmonyOS App Passes 100 Million Installs, a First for Non-Huawei Apps",
+    "link": "https://pandaily.com/wechat-harmonyos-app-installs-surpass-100-million",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2027-01-01T23:19:42.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.692Z",
+    "snippet": "The HarmonyOS version of WeChat passed 100 million installs on January 1, which IT Home reported as the first such milestone for a non-Huawei official app on HarmonyOS.",
+    "images": [
+      "https://cms-image.pandaily.com/1/pick8_wechat_harmonyos_installs_39d5e26e7d.png"
+    ]
+  },
+  {
+    "id": "a2be60758b5664c2",
+    "title": "MetaX Makes Open Source a Strategic Choice, Citing 70+ GitHub Projects in 2026",
+    "link": "https://pandaily.com/metax-open-source-strategic-choice-maca-annual-conference",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2027-01-01T23:19:41.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.693Z",
+    "snippet": "MetaX CTO Yang Jian said at the MACA Open Source Annual Conference 2026 that the GPU maker has made open source a strategic choice, citing 70+ GitHub projects in 2026.",
+    "images": [
+      "https://cms-image.pandaily.com/1/pick3_metax_open_source_gpu_f121cd0a73.png"
+    ]
+  },
+  {
+    "id": "b9361f7e8c2f2234",
+    "title": "Alibaba's Accio Team Open-Sources SkyCUA, a Dual-Speed Real-Time Computer-Use Agent",
+    "link": "https://pandaily.com/alibaba-accio-skycua-dual-speed-real-time-computer-use-agent",
+    "source": "Pandaily",
+    "category": "China AI",
+    "publishedAt": "2027-01-01T23:19:40.000Z",
+    "fetchedAt": "2027-01-02T05:20:31.693Z",
+    "snippet": "Alibaba's Accio team and collaborators open-sourced SkyCUA, a dual-speed computer-use agent whose authors report up to 4x faster model time on desktop and web tasks.",
+    "images": [
+      "https://cms-image.pandaily.com/1/pick2_skycua_computer_use_agent_515625a428.png"
+    ]
+  },
+  {
     "id": "58225d1877325794",
     "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
     "link": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
@@ -10,7 +300,12 @@
     "snippet": "AMD’s Adrenalin 26.12.1 driver reportedly allows 12 shader engines on RDNA 5, enough for a theoretical 192 compute units on next-generation GPUs.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/qRpN28d55xmqtKEL8PXaES-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "d97ca56e74614cce",
@@ -27,7 +322,12 @@
       "https://cdn.mos.cms.futurecdn.net/yv3bLBKbQv3cPuXan6h6zD-1920-80.webp",
       "https://cdn.mos.cms.futurecdn.net/NNV2K4A7Pfhog5sw5mLryD-1920-80.webp",
       "https://cdn.mos.cms.futurecdn.net/DWZeTSYzyKuQAZP3uCynyD-1920-80.webp"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "2d6a089de3c67a10",
@@ -40,7 +340,12 @@
     "snippet": "The draft AI law covers 81 articles and is meant to be China's overarching legal framework on the technology.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/WuSZMtPVTHfT5VWcHyNwhC-1920-80.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "89acbac20b238863",
@@ -51,7 +356,12 @@
     "publishedAt": "2027-01-01T18:00:00.000Z",
     "fetchedAt": "2027-01-01T19:34:29.594Z",
     "snippet": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "5655296a6eb7919a",
@@ -64,7 +374,12 @@
     "snippet": "Cuba is relying heavily on China to develop military drone systems, part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on Friday as the White House sought to counter Democratic crit",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/a6c3a7ad-a73a-4d1f-b11a-0f9d6b564d89_964d0d81.jpg?itok=xQIs5ZC3&v=1798826232"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "f1f3825ad792b8d7",
@@ -78,7 +393,12 @@
     "images": [
       "https://cdn.mos.cms.futurecdn.net/ZXkBPmZUbuQHKXSw6sdp2k-1920-80.png",
       "https://cdn.mos.cms.futurecdn.net/46mzsEGE4FJHHWd7ZYxczj-1920-80.png"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "f5b9e461bdfa2144",
@@ -91,7 +411,12 @@
     "snippet": "Redesign of MEMS increases net heat dissipation of 3rd Generation AirJet Mini by 107% at the cost of 20% higher power consumption.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/79scr7btg5nCvb4Sg2oSTa-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "9c467ae1ee09e535",
@@ -105,7 +430,12 @@
     "images": [
       "https://cdn.mos.cms.futurecdn.net/EF2yPMnNhPeRZwq8f93mk8-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/KkLi8RC4TpnKGkPCnoLPk8-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "5a1e11e0658d0f6c",
@@ -118,7 +448,12 @@
     "snippet": "According to Epoch AI's market share estimates, Google's TPUs commanded more than a quarter of AI compute capacity in the middle of 2026, emerging as a key rival to Nvidia's market dominance.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/9yjpJGx28XVepArU3M5vBD-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "32828bbac893e2fd",
@@ -134,7 +469,12 @@
       "https://cdn.mos.cms.futurecdn.net/ewVtcyjdLomxtsYCTavMVB-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/Zos58pQM47GXoduZaCHGVB-1920-80.jpg",
       "https://cdn.mos.cms.futurecdn.net/T3vKo2XqWrhChNBom6YQVB-1920-80.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "3f7e82c0cbb05c91",
@@ -147,7 +487,12 @@
     "snippet": "We have selected seven of the most interesting and important news stories covering US-China relations from the past few weeks. If you would like to see more of our reporting, please consider subscribing. 1. US, China extend Busan trade truce for 6 months, days",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/385f1e92-cbdf-4b42-89d9-606c8327e0c0_91bd270e.jpg?itok=bGAeJefD&v=1798405701"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "e75b905d893d11e9",
@@ -160,7 +505,12 @@
     "snippet": "Ukrainian President Volodymyr Zelensky said his country is set to receive its first Gripen fighter jets from Sweden in February, in his New Year’s address. The aircraft are capable of shooting down the Russian glide bombs that are causing extensive destruction",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/0a150e8c-1a50-4c2f-ac88-caa1a55058de_07d94d0c.jpg?itok=IH3T_P5e&v=1798808458"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "4424274ede8ab013",
@@ -174,7 +524,12 @@
     "images": [
       "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
       "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-500x500.jpg"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "0cfdc786025b770e",
@@ -187,7 +542,12 @@
     "snippet": "At least two people died in fireworks accidents as Germany rang in the new year, authorities said late on Thursday and early on Friday, prompting debate over the country’s liberal pyrotechnics laws. Unlike countries such as France, Australia or the United Stat",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/4c55b5e7-a25f-4ded-8659-6770985f273f_4d1c5afa.jpg?itok=G6TDqwce&v=1798804174"
-    ]
+    ],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "5874dde20b295dfc",
@@ -198,7 +558,12 @@
     "publishedAt": "2027-01-01T10:00:00.000Z",
     "fetchedAt": "2027-01-01T19:34:29.631Z",
     "snippet": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hand",
-    "images": []
+    "images": [],
+    "titleZh": "",
+    "snippetZh": "",
+    "translatedAt": "",
+    "translationProvider": "",
+    "translationModel": ""
   },
   {
     "id": "4556a55984a6907d",
@@ -211,162 +576,7 @@
     "snippet": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribin",
     "images": [
       "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/99955b36-5520-4a79-846a-92fd81f04561_d1418418.jpg?itok=2unRGcbO&v=1798785501"
-    ]
-  },
-  {
-    "id": "3e66ac09eb93459e",
-    "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
-    "link": "https://arxiv.org/abs/2612.49216",
-    "source": "arXiv AI",
-    "category": "Other AI Tech",
-    "publishedAt": "2027-01-01T05:00:00.000Z",
-    "fetchedAt": "2027-01-01T05:52:46.008Z",
-    "snippet": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and da",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "889ef145f33f9526",
-    "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
-    "link": "https://arxiv.org/abs/2612.49247",
-    "source": "arXiv AI",
-    "category": "Other AI Tech",
-    "publishedAt": "2027-01-01T05:00:00.000Z",
-    "fetchedAt": "2027-01-01T05:52:46.008Z",
-    "snippet": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "f484b9d0a744db80",
-    "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-    "link": "https://arxiv.org/abs/2612.49257",
-    "source": "arXiv AI",
-    "category": "Other AI Tech",
-    "publishedAt": "2027-01-01T05:00:00.000Z",
-    "fetchedAt": "2027-01-01T05:52:46.008Z",
-    "snippet": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exa",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "73548834a302c0f4",
-    "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
-    "link": "https://arxiv.org/abs/2612.49295",
-    "source": "arXiv AI",
-    "category": "Other AI Tech",
-    "publishedAt": "2027-01-01T05:00:00.000Z",
-    "fetchedAt": "2027-01-01T05:52:46.009Z",
-    "snippet": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We iden",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "3eb7a866a9b0dd58",
-    "title": "On the reliability of introspective self-reports in language models",
-    "link": "https://arxiv.org/abs/2612.49305",
-    "source": "arXiv AI",
-    "category": "Other AI Tech",
-    "publishedAt": "2027-01-01T05:00:00.000Z",
-    "fetchedAt": "2027-01-01T05:52:46.009Z",
-    "snippet": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of the",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "513d7c0ce4c4cdc5",
-    "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
-    "link": "https://arxiv.org/abs/2612.49306",
-    "source": "arXiv AI",
-    "category": "Other AI Tech",
-    "publishedAt": "2027-01-01T05:00:00.000Z",
-    "fetchedAt": "2027-01-01T05:52:46.009Z",
-    "snippet": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: t",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "6e52b08c28e49115",
-    "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
-    "link": "https://arxiv.org/abs/2612.49312",
-    "source": "arXiv AI",
-    "category": "Other AI Tech",
-    "publishedAt": "2027-01-01T05:00:00.000Z",
-    "fetchedAt": "2027-01-01T05:52:46.009Z",
-    "snippet": "arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conju",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "dcf010ab7a70b962",
-    "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
-    "link": "https://arxiv.org/abs/2612.49335",
-    "source": "arXiv AI",
-    "category": "Other AI Tech",
-    "publishedAt": "2027-01-01T05:00:00.000Z",
-    "fetchedAt": "2027-01-01T05:52:46.009Z",
-    "snippet": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "7319c158312060c1",
-    "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
-    "link": "https://arxiv.org/abs/2612.49351",
-    "source": "arXiv AI",
-    "category": "Other AI Tech",
-    "publishedAt": "2027-01-01T05:00:00.000Z",
-    "fetchedAt": "2027-01-01T05:52:46.009Z",
-    "snippet": "arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of ele",
-    "images": [],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "db03693be5a56c44",
-    "title": "Discovering Covert Group-Conditional Behavior in LLMs",
-    "link": "https://arxiv.org/abs/2612.49353",
-    "source": "arXiv AI",
-    "category": "Other AI Tech",
-    "publishedAt": "2027-01-01T05:00:00.000Z",
-    "fetchedAt": "2027-01-01T05:52:46.009Z",
-    "snippet": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. I",
-    "images": [],
+    ],
     "titleZh": "",
     "snippetZh": "",
     "translatedAt": "",
@@ -5922,191 +6132,6 @@
     "snippet": "An investigation of publicly available documents reveals that Chinese companies ordered millions of dollars' worth of Nvidia AI chips from 2023 to 2026.",
     "images": [
       "https://cdn.mos.cms.futurecdn.net/Uv5wjssM7zH4Bq9VGAsRV3-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "fafbea973964ef61",
-    "title": "Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-23T16:34:26.000Z",
-    "fetchedAt": "2026-12-23T18:47:44.165Z",
-    "snippet": "Russia launched missiles and drones at Ukraine’s capital Kyiv and other major cities on Wednesday just hours before a Christmas ceasefire was due to begin, after a heavy night of attacks that killed at least ‌19 people and left dozens injured. In the southeast",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/1847af0c-faae-40f9-8f05-108893d3100e_6769f47d.jpg?itok=g0JGB38R&v=1798043659"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "55cd6c63e6ce055e",
-    "title": "Russian barrage kills at least 20 in Ukraine before Christmas ceasefire",
-    "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-23T16:34:26.000Z",
-    "fetchedAt": "2026-12-24T05:21:58.232Z",
-    "snippet": "Russia launched missiles and drones at Ukraine’s capital, Kyiv, and other major cities on Wednesday, just hours before a Christmas ceasefire began, after a heavy night of attacks that killed at least 20 people and injured dozens. A Russian drone damaged the Ky",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/78f1c517-273a-4a6d-9ee9-fcae268c7473_7eaa615d.jpg?itok=H5_FW-6Y&v=1798080069"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "43e867cf78a14222",
-    "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-23T16:20:00.000Z",
-    "fetchedAt": "2026-12-23T18:47:43.894Z",
-    "snippet": "Inner Mongolia has abundant electricity generation capacity, but its local power distribution infrastructure cannot expand fast enough to accommodate demand from new data centers.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/RE8o4v8CYitxoGAJXmpV9U-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "ace28ef0e7532506",
-    "title": "US AI regulations, from principles to (a lack of) actions",
-    "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-    "source": "Ars Technica AI",
-    "category": "US & Global AI",
-    "publishedAt": "2026-12-23T16:01:07.000Z",
-    "fetchedAt": "2026-12-23T18:47:43.910Z",
-    "snippet": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-    "images": [
-      "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-      "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-500x500.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "e4d6ad359953cca0",
-    "title": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-23T15:51:50.000Z",
-    "fetchedAt": "2026-12-23T18:47:43.894Z",
-    "snippet": "Endor Labs researcher Peyton Kennedy found that Odysseus, the self-hosted AI harness and workspace created by PewDiePie, is vulnerable to malicious prompt injection through RSS headlines and URLs, CalDAV invites and MCP calendar output, plus users' personal no",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/DosZJDkT7vgDfMkcpvFzF7-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "1c4e9cdc6c7394ae",
-    "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-23T15:00:00.000Z",
-    "fetchedAt": "2026-12-23T18:47:43.895Z",
-    "snippet": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we explore what the future holds for dedicated GPUs.",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/BmCLctM6aSnQLJTGKsBWRJ-1920-80.jpg",
-      "https://cdn.mos.cms.futurecdn.net/kFfGyfNqTa5aBTMGtWdLjD-1920-80.jpg",
-      "https://cdn.mos.cms.futurecdn.net/tGgdbed9CKFZtKFVvkoFyb-1920-80.jpg",
-      "https://cdn.mos.cms.futurecdn.net/SJwcUNbmofFcDsiP5VBd6Y-1920-80.png",
-      "https://cdn.mos.cms.futurecdn.net/fG6k3NRNFC6buLLATBY3Z7-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "c2fd02a1e5481811",
-    "title": "Finland’s air force shoots down suspected drone in latest security incident",
-    "link": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-23T14:47:34.000Z",
-    "fetchedAt": "2026-12-23T18:47:44.165Z",
-    "snippet": "A Finnish fighter jet on Wednesday shot down a suspected drone over central Finland, the air force said as officials launched an investigation into the origin of the unmanned aircraft. Finland has a 1,340km (830 miles) border with Russia and joined Nato in 202",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/768bc671-b777-4733-98d8-1f115a9f2ed3_74ae3836.jpg?itok=K_by4g7j&v=1798037243"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "b2ca580908208ba8",
-    "title": "Finnish fighter jet shoots down unmanned object that crossed border",
-    "link": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident",
-    "source": "SCMP Tech",
-    "category": "China AI",
-    "publishedAt": "2026-12-23T14:47:34.000Z",
-    "fetchedAt": "2026-12-24T05:21:58.232Z",
-    "snippet": "A Finnish fighter jet on Wednesday shot down an unmanned flying object over central Finland that crossed into the country over its eastern Russian border, the air force said as officials launched an investigation into the incident. Finland has a 1,340km (830-m",
-    "images": [
-      "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/c92fba93-ba34-4400-9c05-6b925b92f6b6_f077ede7.jpg?itok=6vdYbaOR&v=1798082319"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "380cc4cd82a8b9a1",
-    "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
-    "link": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-23T14:30:00.000Z",
-    "fetchedAt": "2026-12-23T18:47:43.895Z",
-    "snippet": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/6nta6BCLU36WmP2YccZKB5-1920-80.jpg"
-    ],
-    "titleZh": "",
-    "snippetZh": "",
-    "translatedAt": "",
-    "translationProvider": "",
-    "translationModel": ""
-  },
-  {
-    "id": "b6fd9da56c3af2d3",
-    "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
-    "source": "Tom's Hardware",
-    "category": "AI Hardware",
-    "publishedAt": "2026-12-23T14:00:00.000Z",
-    "fetchedAt": "2026-12-23T18:47:43.895Z",
-    "snippet": "Samsung Electronics will pay semiconductor workers performance bonuses up to 100% of their base salary for the second half of 2026. This is on top of Samsung's profit-sharing program that union members approved in May. Employees in Samsung's device division we",
-    "images": [
-      "https://cdn.mos.cms.futurecdn.net/LfKC4ux6U3kDuWKCaGCJG8-1920-80.jpg"
     ],
     "titleZh": "",
     "snippetZh": "",
